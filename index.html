@@ -386,6 +386,56 @@
       outline: none;
       cursor: pointer;
     }
+    .filter-sort-bar {
+  display: flex;
+  gap: 8px;
+  padding: 8px 14px 4px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.filter-sort-bar select {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  max-width: 100%;
+}
+.cat-section-header {
+  grid-column: 1 / -1;
+  background: #eef2ff;
+  color: var(--secondary);
+  border-left: 4px solid var(--primary);
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+.qty-input {
+  width: 48px;
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 2px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+  background: #fff;
+  -moz-appearance: textfield;
+}
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
   </style>
 </head>
 <body class="is-admin">
@@ -425,6 +475,19 @@
       <input type="file" id="imgFolderInput" accept="image/*" multiple="" style="display:none;" onchange="loadLocalImages(this.files)">
     </label>
   </div>
+</div>
+<div class="filter-sort-bar">
+  <select id="catSelect" aria-label="Chọn danh mục" onchange="onCatSelectChange(this.value)">
+    <option value="Tất cả">Tất cả danh mục</option>
+  </select>
+  <select id="sortSelect" aria-label="Sắp xếp hàng hoá" onchange="applyCatalogView()">
+    <option value="default">Mặc định (thứ tự bảng)</option>
+    <option value="group_cat">Gom theo danh mục (A → Z)</option>
+    <option value="price_asc">Giá sau CK: Thấp → Cao</option>
+    <option value="price_desc">Giá sau CK: Cao → Thấp</option>
+    <option value="code_asc">Mã hàng: A → Z</option>
+    <option value="name_asc">Tên hàng: A → Z</option>
+  </select>
 </div>
 
 <div class="grid" id="productGrid">
@@ -3958,44 +4021,6 @@
           </div>
           <div class="qty-ctrl">
             <button class="btn-add" onclick="updateQty('T34V', 1)">+ Chọn đặt</button>
-          </div>
-        </div>
-      </div>
-    
-      <div class="card">
-        <div>
-          <div class="img-wrap">
-            <img src="https://catalog.thienanpham47s1.workers.dev/assets/T21.jpg" alt="T21" onload="this.style.display='block';this.nextElementSibling.style.display='none';" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" style="display: none;">
-            <div class="img-placeholder" style="display: block;">Ảnh: images/T21.jpg<br>(Bấm "Gắn ảnh từ máy")</div>
-          </div>
-          <div class="card-top">
-            <span class="code">T21</span>
-            <div style="display:flex;align-items:center;gap:4px;">
-              <span class="badge-cat">Ổ cắm không dây 3000W</span>
-              <div class="card-admin-actions">
-                <button onclick="openEditor('T21')" style="border:1px solid var(--border);background:#f9fafb;border-radius:6px;padding:2px 6px;font-size:0.68rem;font-weight:700;cursor:pointer;">Sửa</button>
-                <button onclick="deleteProductByCode('T21')" title="Xóa" style="border:1px solid #fecaca;background:#fef2f2;color:#b91c1c;border-radius:6px;padding:2px 5px;font-size:0.68rem;font-weight:700;cursor:pointer;">✕</button>
-              </div>
-            </div>
-          </div>
-          <div class="name">Ổ thái 2 cửa đa năng</div>
-          <div class="meta">Màu kem, đế đen | 20 SP/Hộp, 10 Hộp/Thùng</div>
-        </div>
-        <div>
-          <div class="price-row">
-            <div class="price-stack">
-              <div class="price-line">
-                <span class="price-label">Giá sỉ:</span>
-                <span class="price ">14.500 đ</span>
-              </div>
-              <div class="price-line">
-                <span class="price-label">Sau CK 10%:</span>
-                <span class="price-net ">13.050 đ</span>
-              </div>
-            </div>
-          </div>
-          <div class="qty-ctrl">
-            <button class="btn-add" onclick="updateQty('T21', 1)">+ Chọn đặt</button>
           </div>
         </div>
       </div>
@@ -11789,6 +11814,44 @@
           </div>
         </div>
       </div>
+    
+      <div class="card">
+        <div>
+          <div class="img-wrap">
+            <img src="https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T21.jpg" alt="Ổ CẮM ĐA NĂNG" onload="this.style.display='block';this.nextElementSibling.style.display='none';" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" style="display: block;">
+            <div class="img-placeholder" style="display:none;">Ảnh: images/Ổ CẮM ĐA NĂNG.jpg<br>(Bấm "Gắn ảnh từ máy")</div>
+          </div>
+          <div class="card-top">
+            <span class="code">Ổ CẮM ĐA NĂNG</span>
+            <div style="display:flex;align-items:center;gap:4px;">
+              <span class="badge-cat">Ổ cắm đa năng</span>
+              <div class="card-admin-actions">
+                <button onclick="openEditor('Ổ CẮM ĐA NĂNG')" style="border:1px solid var(--border);background:#f9fafb;border-radius:6px;padding:2px 6px;font-size:0.68rem;font-weight:700;cursor:pointer;">Sửa</button>
+                <button onclick="deleteProductByCode('Ổ CẮM ĐA NĂNG')" title="Xóa" style="border:1px solid #fecaca;background:#fef2f2;color:#b91c1c;border-radius:6px;padding:2px 5px;font-size:0.68rem;font-weight:700;cursor:pointer;">✕</button>
+              </div>
+            </div>
+          </div>
+          <div class="name">Ổ thái 2 cửa đa năng</div>
+          <div class="meta">Màu kem đế đen| 20 sp/1 hộp, 10 hộp/1 thùng</div>
+        </div>
+        <div>
+          <div class="price-row">
+            <div class="price-stack">
+              <div class="price-line">
+                <span class="price-label">Giá sỉ:</span>
+                <span class="price ">14.500 đ</span>
+              </div>
+              <div class="price-line">
+                <span class="price-label">Sau CK 10% ★:</span>
+                <span class="price-net ">13.050 đ</span>
+              </div>
+            </div>
+          </div>
+          <div class="qty-ctrl">
+            <button class="btn-add" onclick="updateQty('Ổ CẮM ĐA NĂNG', 1)">+ Chọn đặt</button>
+          </div>
+        </div>
+      </div>
     </div>
 
 <div class="cart-bar">
@@ -11817,7 +11880,7 @@
     <h2>✏️ Chỉnh sửa sản phẩm (Giá &amp; Ảnh)</h2>
     <div class="editor-field">
       <label>Chọn mã sản phẩm</label>
-      <select id="editCodeSelect" onchange="loadEditorItem(this.value)"><option value="S32">S32 — Ổ 3 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="S33">S33 — Ổ 3 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="S42">S42 — Ổ 4 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="S43">S43 — Ổ 4 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="TĐ1">TĐ1 — Đui treo</option><option value="TT1">TT1 — Đui treo</option><option value="VT1">VT1 — Đui vát nổi</option><option value="Đ01">Đ01 — Đui đa năng</option><option value="PA1">PA1 — Đầu nối âm ABS</option><option value="PA2">PA2 — Đầu nối âm PC</option><option value="P40TD">P40TD — Phích cắm ø4</option><option value="P40NH">P40NH — Phích cắm ø4</option><option value="P40ND">P40ND — Phích cắm ø4</option><option value="P48TH">P48TH — Phích cắm ø4.8</option><option value="P48TD">P48TD — Phích cắm ø4.8</option><option value="P48NH">P48NH — Phích cắm ø4.8</option><option value="P48ND">P48ND — Phích cắm ø4.8</option><option value="NN05T">NN05T — Búp trụ nhựa bọc nhôm 5W</option><option value="NN05V">NN05V — Bóng trụ nhựa bọc nhôm 5W</option><option value="NN10T">NN10T — Bóng trụ nhựa bọc nhôm 10W</option><option value="NN10V">NN10V — Bóng trụ nhựa bọc nhôm 10W</option><option value="NN15T">NN15T — Bóng trụ nhựa bọc nhôm 15W</option><option value="NN20T">NN20T — Bóng trụ nhựa bọc nhôm 20W</option><option value="NN30T">NN30T — Bóng trụ nhựa bọc nhôm 30W</option><option value="NN40T">NN40T — Bóng trụ nhựa bọc nhôm 40W</option><option value="NN50T">NN50T — Bóng trụ nhựa bọc nhôm 50W</option><option value="NN60T">NN60T — Bóng trụ nhựa bọc nhôm 60W-65W</option><option value="AL20T">AL20T — Bóng trụ nhôm nguyên khối 20W</option><option value="AL30T">AL30T — Bóng trụ nhôm nguyên khối 30W</option><option value="AL40T">AL40T — Bóng trụ nhôm nguyên khối 40W</option><option value="AL50T">AL50T — Bóng trụ nhôm nguyên khối 50W</option><option value="AL60T">AL60T — Bóng trụ nhôm nguyên khối 60W</option><option value="OV70T">OV70T — Đèn led ovan 70W - 1,2m</option><option value="OV50T">OV50T — Đèn led ovan 50W - 1,2m</option><option value="BN40T">BN40T — Đèn led bán nguyệt 40W - 1,2m</option><option value="BN20T">BN20T — Đèn led bán nguyệt 0,6m</option><option value="CD20">CD20 — Cầu dao an toàn 20A</option><option value="CD30">CD30 — Cầu dao an toàn 30A</option><option value="CD40">CD40 — Cầu dao an toàn 40A</option><option value="A20">A20 — Aptomat 20A</option><option value="A30">A30 — Aptomat 30A</option><option value="A40">A40 — Aptomat 40A</option><option value="S20">S20 — Cầu dao an toàn tay đế sứ 20A</option><option value="S30">S30 — Cầu dao an toàn tay đế sứ 30A</option><option value="S60">S60 — Cầu dao an toàn tay đế sứ 60A</option><option value="BC1">BC1 — Bảng điện cầu chì 30A liền ổ cắm và 1 công tắc</option><option value="BC2">BC2 — Bảng điện cầu chì 30A liền ổ cắm và 2 công tắc</option><option value="BC3">BC3 — Bảng điện cầu chì 30A liền ổ cắm và 3 công tắc</option><option value="BA1">BA1 — Bảng điện cầu dao an toàn 30A liền ổ cắm và 1 công tắc</option><option value="BA2">BA2 — Bảng điện cầu dao an toàn 30A liền ổ cắm và 2 công tắc</option><option value="BA3">BA3 — Bảng điện cầu dao an toàn 30A liền ổ cắm và 3 công tắc</option><option value="TK3F">TK3F — Tắc kê 6 khía 3F màu trắng</option><option value="TK4F">TK4F — Tắc kê 6 khía 4F màu trắng</option><option value="TK5F">TK5F — Tắc kê 6 khía 5F màu trắng</option><option value="TK6F">TK6F — Tắc kê 6 khía 6F màu trắng</option><option value="TK7F">TK7F — Tắc kê 6 khía 7F màu trắng</option><option value="TK12F">TK12F — Tắc kê 6 khía 12F màu trắng</option><option value="TK14F">TK14F — Tắc kê 6 khía 14F màu trắng</option><option value="TK16F">TK16F — Tắc kê 6 khía 16F màu trắng</option><option value="TK3R">TK3R — Tắc kê 6 khía 3F đóng rời màu trắng</option><option value="HT5X">HT5X — Tắc kê hỏa tiễn 5F màu xanh</option><option value="HT5V">HT5V — Tắc kê hỏa tiễn 5F màu vàng</option><option value="T12X">T12X — Tắc kê trơn 12 màu xanh</option><option value="T14X">T14X — Tắc kê trơn 14 màu xanh</option><option value="TKB8T">TKB8T — Tắc kê khung bao trắng loại 8 x 80</option><option value="TKB10T">TKB10T — Tắc kê khung bao trắng loại 10 x 100</option><option value="TK12FA">TK12FA — Tắc kê 6 khía 12FA cao cấp màu trắng</option><option value="TK16FA">TK16FA — Tắc kê 6 khía 16FA cao cấp màu trắng</option><option value="HT3X">HT3X — Tắc kê hỏa tiễn 3F màu xanh</option><option value="TKR8X">TKR8X — Tắc kê râu 8*50 màu xanh</option><option value="ĐN1">ĐN1 — Bộ chia</option><option value="CB1">CB1 — Công tắc bảng điện</option><option value="CT1">CT1 — Công tắc quả nhót</option><option value="CT2">CT2 — Công tắc quả nhót</option><option value="CC1">CC1 — Cầu chì</option><option value="CA1">CA1 — Bộ chụp áp</option><option value="CT3">CT3 — Công tắc liền đui dài 2.5m</option><option value="CT5">CT5 — Công tắc liền đui dài 4.5m</option><option value="CT1A">CT1A — Công tắc liền đui dài 9.5m</option><option value="DT1">DT1 — Dây nguồn đa năng 4500W - 2.7m</option><option value="DT2">DT2 — Dây nguồn đa năng 4500W - 4.7m</option><option value="DT3">DT3 — Dây nguồn đa năng 4500W - 9.5m</option><option value="DA3">DA3 — Dây phích âm - 2.5m</option><option value="DA5">DA5 — Dây phích âm - 4.5m</option><option value="DA1A">DA1A — Dây phích âm - 9.5m</option><option value="DN2">DN2 — Dây nguồn đa năng 2200W - 1.8m</option><option value="DN1">DN1 — Dây nguồn đa năng 2200W - 1.8m</option><option value="DN">DN — Dây nguồn đa năng 2200W - 1.2m</option><option value="T41">T41 — Ổ thái 4 cửa đa năng chống cháy</option><option value="T42">T42 — Ổ thái 4 cửa đa năng chống cháy</option><option value="T43">T43 — Ổ thái 4 cửa đa năng chống cháy</option><option value="T34">T34 — Ổ thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="T34V">T34V — Ổ thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="T21">T21 — Ổ thái 2 cửa đa năng</option><option value="T22">T22 — Ổ thái 2 cửa đa năng chống cháy, chống vỡ</option><option value="T23">T23 — Ổ thái 2 cửa đa năng chống cháy, chống vỡ</option><option value="T31">T31 — Ổ 3 cửa đa năng</option><option value="T32">T32 — Ổ 3 cửa đa năng chống cháy, chống vỡ</option><option value="T33">T33 — Ổ 3 cửa đa năng chống cháy, chống vỡ</option><option value="T32V">T32V — Ổ cắm thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="T33V">T33V — Ổ cắm thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="TC43">TC43 — Ổ 4P1500W - 2.5m</option><option value="TC45">TC45 — Ổ 4P1500W - 4.5m</option><option value="TC4A">TC4A — Ổ 4P1500W - 9.5m</option><option value="TT43">TT43 — Ổ 4P1500W - 2.5m</option><option value="TT45">TT45 — Ổ 4P1500W - 4.5m</option><option value="TT4A">TT4A — Ổ 4P1500W - 9.5m</option><option value="TĐ43">TĐ43 — Ổ 4P1500W - 2.5m</option><option value="TĐ45">TĐ45 — Ổ 4P1500W - 4.5m</option><option value="TĐ4A">TĐ4A — Ổ 4P1500W - 9.5m</option><option value="TC33">TC33 — Ổ 3P1500W - 2.5m</option><option value="TC35">TC35 — Ổ 3P1500W - 4.5m</option><option value="TC3A">TC3A — Ổ 3P1500W - 9.5m</option><option value="TT33">TT33 — Ổ 3P1500W - 2.5m</option><option value="TT35">TT35 — Ổ 3P1500W - 4.5m</option><option value="TT3A">TT3A — Ổ 3P1500W - 9.5m</option><option value="TĐ33">TĐ33 — Ổ 3P1500W - 2.5m</option><option value="TĐ35">TĐ35 — Ổ 3P1500W - 4.5m</option><option value="TĐ3A">TĐ3A — Ổ 3P1500W - 9.5m</option><option value="T2C43">T2C43 — Ổ 4P3000W - 2.5m</option><option value="T2C45">T2C45 — Ổ 4P3000W - 4.5m</option><option value="T2C4A">T2C4A — Ổ 4P3000W - 9.5m</option><option value="T2T43">T2T43 — Ổ 4P3000W - 2.5m</option><option value="T2T45">T2T45 — Ổ 4P3000W - 4.5m</option><option value="T2T4A">T2T4A — Ổ 4P3000W - 9.5m</option><option value="T2Đ43">T2Đ43 — Ổ 4P3000W - 2.5m</option><option value="T2Đ45">T2Đ45 — Ổ 4P3000W - 4.5m</option><option value="T2Đ4A">T2Đ4A — Ổ 4P3000W - 9.5m</option><option value="T2C33">T2C33 — Ổ 3P3000W - 2.5m</option><option value="T2C35">T2C35 — Ổ 3P3000W - 4.5m</option><option value="T2C3A">T2C3A — Ổ 3P3000W - 9.5m</option><option value="T2T33">T2T33 — Ổ 3P3000W - 2.5m</option><option value="T2T35">T2T35 — Ổ 3P3000W - 4.5m</option><option value="T2T3A">T2T3A — Ổ 3P3000W - 9.5m</option><option value="T2Đ33">T2Đ33 — Ổ 3P3000W - 2.5m</option><option value="T2Đ35">T2Đ35 — Ổ 3P3000W - 4.5m</option><option value="T2Đ3A">T2Đ3A — Ổ 3P3000W - 9.5m</option><option value="C3D33">C3D33 — Ổ 3P3000W - 2.5m</option><option value="C3D35">C3D35 — Ổ 3P3000W - 4.5m</option><option value="C3D3A">C3D3A — Ổ 3P3000W - 9.5m</option><option value="T3D33">T3D33 — Ổ 3P3000W - 2.5m</option><option value="T3D35">T3D35 — Ổ 3P3000W - 4.5m</option><option value="T3D3A">T3D3A — Ổ 3P3000W - 9.5m</option><option value="C4D43">C4D43 — Ổ 3P3000W - 2.5m</option><option value="C4D45">C4D45 — Ổ 3P3000W - 4.5m</option><option value="C4D4A">C4D4A — Ổ 3P3000W - 9.5m</option><option value="T4D43">T4D43 — Ổ 3P3000W - 2.5m</option><option value="T4D45">T4D45 — Ổ 3P3000W - 4.5m</option><option value="T4D4A">T4D4A — Ổ 3P3000W - 9.5m</option><option value="OQ30T">OQ30T — Ổ cắm cuốn dây chịu tải P3000W - 3m</option><option value="OQ50T">OQ50T — Ổ cắm cuốn dây chịu tải P3000W - 5m</option><option value="OQ95T">OQ95T — Ổ cắm cuốn dây chịu tải P3000W - 9m</option><option value="OQ30V">OQ30V — Ổ cắm cuốn dây chịu tải P3000W - 3m</option><option value="OQ50V">OQ50V — Ổ cắm cuốn dây chịu tải P3000W - 5m</option><option value="OQ95V">OQ95V — Ổ cắm cuốn dây chịu tải P3000W - 9m</option><option value="T2T63">T2T63 — Ổ 6P3000W - 2.5m</option><option value="T2T65">T2T65 — Ổ 6P3000W - 4.5m</option><option value="T2T6A">T2T6A — Ổ 6P3000W - 9.5m</option><option value="T2C63">T2C63 — Ổ 6P3000W - 2.5m</option><option value="T2C65">T2C65 — Ổ 6P3000W - 4.5m</option><option value="T2C6A">T2C6A — Ổ 6P3000W - 9.5m</option><option value="TN2V">TN2V — Ổ 2P6000W</option><option value="TN2T">TN2T — Ổ 2P6000W</option><option value="TN3V">TN3V — Ổ 3P6000W</option><option value="TN3T">TN3T — Ổ 3P6000W</option><option value="TN4V">TN4V — Ổ 4P6000W</option><option value="TN4T">TN4T — Ổ 4P6000W</option><option value="TN6V">TN6V — Ổ 6P6000W</option><option value="TN6T">TN6T — Ổ 6P6000W</option><option value="TC2V">TC2V — Ổ 2P6000W</option><option value="TC2T">TC2T — Ổ 2P6000W</option><option value="TC3V">TC3V — Ổ 3P6000W</option><option value="TC3T">TC3T — Ổ 3P6000W</option><option value="TC4V">TC4V — Ổ 4P6000W</option><option value="TC4T">TC4T — Ổ 4P6000W</option><option value="TC6V">TC6V — Ổ 6P6000W</option><option value="TC6T">TC6T — Ổ 6P6000W</option><option value="VN1">VN1 — Đui vát nở</option><option value="P2T">P2T — Phích siêu chịu tải 6000W - 2 lớp</option><option value="P2C">P2C — Phích siêu chịu tải 6000W - 2 lớp</option><option value="P2N">P2N — Phích siêu chịu tải 6000W - 2 lớp</option><option value="P2TD">P2TD — Phích siêu chịu tải 6000W - 2 lớp, kiểu 2</option><option value="P2CD">P2CD — Phích cắm siêu chịu tải 6000W, 2 lớp, kiểu 2</option><option value="P1">P1 — Phích cắm siêu chịu tải 6000W, 1 lớp</option><option value="AC1">AC1 — Phích cắm âm, siêu chịu tải 6000W, 1 lớp</option><option value="AT1">AT1 — Phích cắm âm, siêu chịu tải 6000W, 1 lớp</option><option value="TP33">TP33 — Ổ 3P4500W - 2.5m</option><option value="TP35">TP35 — Ổ 3P4500W - 4.5m</option><option value="TP3A">TP3A — Đèn pin đội đầu TP-3A 2W</option><option value="TP43">TP43 — Ổ 4P4500W - 2.5m</option><option value="TP45">TP45 — Ổ 4P4500W - 4.5m</option><option value="TP4A">TP4A — Ổ 4P4500W - 9.5m</option><option value="TP63">TP63 — Ổ 6P4500W - 2.5m</option><option value="TP65">TP65 — Ổ 6P4500W - 4.5m</option><option value="TP6A">TP6A — Đèn pin đội đầu TP-6A 3W</option><option value="TG-LCS-IN">TG-LCS-IN — Lưỡi cắt sắt Inox TOLGA (hộp 50 cái)</option><option value="TG-VN21T">TG-VN21T — Vòi nước nhựa núm tròn Φ 21 TOLGA</option><option value="TG-VN27T">TG-VN27T — Vòi nước nhựa núm tròn Φ 27 TOLGA</option><option value="TG-VN21">TG-VN21 — Vòi nước nhựa Φ 21 TOLGA</option><option value="TG-VN27">TG-VN27 — Vòi nước nhựa Φ 27 TOLGA</option><option value="RO-BO3">RO-BO3 — Bộ 3 cốc lọc thô / lõi lọc RO</option><option value="RO-LOI4">RO-LOI4 — Dàn 4 lõi lọc chức năng RO</option><option value="RO-COC3">RO-COC3 — Bộ 3 cốc lọc 10 inch</option><option value="RO-BONG300">RO-BONG300 — Bông lọc / lõi cuộn RO (300m)</option><option value="RO-L1">RO-L1 — Lõi lọc PP 5 Micron AQUA</option><option value="RO-L2">RO-L2 — Lõi lọc GAC Than hoạt tính AQUA</option><option value="RO-L3">RO-L3 — Lõi lọc PP 1 Micron AQUA</option><option value="RO-OCB">RO-OCB — Lõi lọc OCB / Carbon Block</option><option value="RO-VANBA">RO-VANBA — Van bình áp lọc nước RO</option><option value="RO-APCAO">RO-APCAO — Van áp cao lọc nước RO</option><option value="RO-MANG">RO-MANG — Màng lọc RO</option><option value="RO-MANGV">RO-MANGV — Màng lọc RO cao cấp (hộp vàng)</option><option value="KE-MG">KE-MG — Chân kệ máy giặt</option><option value="KE-TL">KE-TL — Chân kệ tủ lạnh</option><option value="RO-BOM">RO-BOM — Bơm tăng áp lọc nước RO</option><option value="RO-ADAP">RO-ADAP — Nguồn Adapter bơm RO</option><option value="SOLAR-500">SOLAR-500 — Đèn pha Solar Light 500W IP67</option><option value="PHA-300">PHA-300 — Đèn pha LED 300W</option><option value="PHA-200">PHA-200 — Đèn pha LED 200W</option><option value="RO-FLOW">RO-FLOW — Van FLOW 300</option><option value="RO-CO5K">RO-CO5K — Cút nối nhanh lọc nước RO</option><option value="RO-KHOA">RO-KHOA — Khóa nước / van bi inox RO</option><option value="RO-VOI">RO-VOI — Vòi rửa máy lọc nước</option><option value="RO-BA32">RO-BA32 — Bình áp nhựa 3.2G TECOMEN</option><option value="RO-VANTU">RO-VANTU — Van điện từ 24VDC</option><option value="GAS-PQ68">GAS-PQ68 — Van điều áp gas PQ-68</option><option value="GAS-FW">GAS-FW — Van điều áp gas Fine Wave</option><option value="GAS-BEP6">GAS-BEP6 — Bếp gas công nghiệp 6 lò (68x54x10cm)</option><option value="GAS-DAY">GAS-DAY — Dây gas Yeon Young / cuộn</option><option value="BK-5F">BK-5F — Băng keo chống thấm Nano Top One 5F</option><option value="BK-10F">BK-10F — Băng keo chống thấm Nano Top One 10F</option><option value="BK-15F">BK-15F — Băng keo chống thấm Nano Top One 15F</option><option value="BK-20F">BK-20F — Băng keo chống thấm Nano Top One 20F</option><option value="KEO-NEN">KEO-NEN — Keo nến cây (1kg)</option><option value="DAO-98">DAO-98 — Dao rọc giấy &amp; lưỡi (mã 9.8)</option><option value="DAO-104">DAO-104 — Dao rọc giấy cam (mã 10.4)</option><option value="KE-XOAY">KE-XOAY — Đế kê góc xoay đa năng</option><option value="BTD-L">BTD-L — Bút thử điện (loại lớn)</option><option value="BTD-N">BTD-N — Bút thử điện (loại nhỏ)</option><option value="OW-68MC-E">OW-68MC-E — Bếp gas dương mặt kính OWANI 68MC (E)</option><option value="OW-68MC-F">OW-68MC-F — Bếp gas dương mặt kính OWANI 68MC (F)</option><option value="OW-BT2200">OW-BT2200 — Bếp từ đơn OWANI BT-2200</option><option value="BK-2F42">BK-2F42 — Băng keo trong 2F 42</option><option value="BK-4F8">BK-4F8 — Băng keo trong 4F 8</option><option value="DAY-RUT">DAY-RUT — Dây rút nhựa (1kg)</option><option value="BK-SIEUDINH">BK-SIEUDINH — Băng keo siêu dính BK</option><option value="TP2566">TP2566 — Máy ép chậm Tâm Phát TP 2566</option><option value="PT2688">PT2688 — Máy xịt rửa xe PT-2688 2800W</option><option value="PT2699">PT2699 — Máy xịt rửa xe PT-2699 2800W</option><option value="TP2L">TP2L — Ấm siêu tốc TP 2L (1500W)</option><option value="TP2626">TP2626 — Ấm siêu tốc TP 2626 (1500W)</option><option value="TP2688">TP2688 — Ấm siêu tốc TP 2688 (1500W)</option><option value="HS588A">HS588A — Quạt hơi nước 40L HS-588A</option><option value="HT1L">HT1L — Nồi cơm điện HATOCHI 1 lít</option><option value="HT12L">HT12L — Nồi cơm điện HATOCHI 1.2 lít</option><option value="HT18L">HT18L — Nồi cơm điện HATOCHI 1.8 lít</option><option value="HT18VIP">HT18VIP — Nồi cơm điện HATOCHI 1.8 lít VIP</option><option value="BTD2P">BTD2P — Bóng tích điện 2 pin 30W</option><option value="TP801">TP801 — Bóng tích điện TP801 50W</option><option value="TP802">TP802 — Bóng tích điện TP802 80W</option><option value="TPV8">TPV8 — Bóng tích điện TPV8 80W</option><option value="TPV12">TPV12 — Bóng tích điện TPV12 120W</option><option value="TP8386">TP8386 — Bóng tích điện TP8386 130W</option><option value="YQ3A">YQ3A — Đèn đội đầu YQ3A</option><option value="Y928">Y928 — Đèn đội đầu Y928</option><option value="ML3">ML3 — Đèn đội đầu ML3</option><option value="YQ6A">YQ6A — Đèn đội đầu YQ6A</option><option value="Y929">Y929 — Đèn đội đầu Y929</option><option value="DL7W3">DL7W3 — Đèn LED Downlight 7W 3 chế độ sáng</option><option value="SV-N">SV-N — Bóng sưởi hồng ngoại Sao Việt (Nhỏ)</option><option value="SV-L">SV-L — Bóng sưởi hồng ngoại Sao Việt (Lớn)</option><option value="LED-NHOT">LED-NHOT — Bóng LED quả nhót đỏ</option><option value="LED-1W">LED-1W — Bóng LED chanh / màu 1W</option><option value="LED-3W">LED-3W — Bóng LED chanh / màu 3W</option><option value="DD-5M">DD-5M — Dây đèn trang trí 5m</option><option value="DD-10M">DD-10M — Dây đèn trang trí 10m</option><option value="DUICB">DUICB — Đui đèn liền phích / cảm biến</option><option value="VM-80">VM-80 — Vợt muỗi sạc rời</option><option value="VM-89">VM-89 — Vợt muỗi</option><option value="TG-TV170">TG-TV170 — Tua vít 2 đầu 3 chức năng 6x170mm</option><option value="TG-BTV">TG-BTV — Bộ tua vít đa năng TOLGA</option><option value="TG-CD150">TG-CD150 — Tua vít 2 đầu cách điện 5x150mm</option><option value="TG-SBK">TG-SBK — Súng bắn keo TOLGA</option><option value="TG-BTD">TG-BTD — Bút thử điện đa năng TOLGA</option><option value="TG-TC3M">TG-TC3M — Thước cuộn TOLGA 3m x 19mm (1 mặt cao su)</option><option value="TG-TC5M1">TG-TC5M1 — Thước cuộn TOLGA 5m x 25mm (1 mặt cao su)</option><option value="TG-TC5M2">TG-TC5M2 — Thước cuộn TOLGA 5m x 25mm (2 mặt cao su)</option><option value="TG-TC75M1">TG-TC75M1 — Thước cuộn TOLGA 7.5m x 25mm (1 mặt cao su)</option><option value="TG-TC75M2">TG-TC75M2 — Thước cuộn TOLGA 7.5m x 25mm (2 mặt cao su)</option><option value="TG-TC10M1">TG-TC10M1 — Thước cuộn TOLGA 10m x 25mm (1 mặt cao su)</option><option value="TG-TC10M2">TG-TC10M2 — Thước cuộn TOLGA 10m x 25mm (2 mặt cao su)</option><option value="TG-LD07">TG-LD07 — Lưỡi dao rọc giấy TOLGA 0.7mm</option><option value="TG-DRG-C">TG-DRG-C — Dao rọc giấy TOLGA màu cam</option><option value="TG-KCC-C">TG-KCC-C — Kéo cắt cành TOLGA (cán cam)</option><option value="TG-KCC-B">TG-KCC-B — Kéo cắt cành TOLGA (thép/bạc)</option><option value="TG-CS1">TG-CS1 — Cạo sàn TOLGA (nhỏ)</option><option value="TG-CS2">TG-CS2 — Cạo sàn TOLGA (dài)</option><option value="TG-KG1">TG-KG1 — Khò ga TOLGA (loại đỏ)</option><option value="TG-KG2">TG-KG2 — Khò ga TOLGA (loại vàng)</option></select>
+      <select id="editCodeSelect" onchange="loadEditorItem(this.value)"><option value="S32">S32 — Ổ 3 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="S33">S33 — Ổ 3 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="S42">S42 — Ổ 4 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="S43">S43 — Ổ 4 cửa đa năng chống cháy, chống vỡ, lõi sứ</option><option value="TĐ1">TĐ1 — Đui treo</option><option value="TT1">TT1 — Đui treo</option><option value="VT1">VT1 — Đui vát nổi</option><option value="Đ01">Đ01 — Đui đa năng</option><option value="PA1">PA1 — Đầu nối âm ABS</option><option value="PA2">PA2 — Đầu nối âm PC</option><option value="P40TD">P40TD — Phích cắm ø4</option><option value="P40NH">P40NH — Phích cắm ø4</option><option value="P40ND">P40ND — Phích cắm ø4</option><option value="P48TH">P48TH — Phích cắm ø4.8</option><option value="P48TD">P48TD — Phích cắm ø4.8</option><option value="P48NH">P48NH — Phích cắm ø4.8</option><option value="P48ND">P48ND — Phích cắm ø4.8</option><option value="NN05T">NN05T — Búp trụ nhựa bọc nhôm 5W</option><option value="NN05V">NN05V — Bóng trụ nhựa bọc nhôm 5W</option><option value="NN10T">NN10T — Bóng trụ nhựa bọc nhôm 10W</option><option value="NN10V">NN10V — Bóng trụ nhựa bọc nhôm 10W</option><option value="NN15T">NN15T — Bóng trụ nhựa bọc nhôm 15W</option><option value="NN20T">NN20T — Bóng trụ nhựa bọc nhôm 20W</option><option value="NN30T">NN30T — Bóng trụ nhựa bọc nhôm 30W</option><option value="NN40T">NN40T — Bóng trụ nhựa bọc nhôm 40W</option><option value="NN50T">NN50T — Bóng trụ nhựa bọc nhôm 50W</option><option value="NN60T">NN60T — Bóng trụ nhựa bọc nhôm 60W-65W</option><option value="AL20T">AL20T — Bóng trụ nhôm nguyên khối 20W</option><option value="AL30T">AL30T — Bóng trụ nhôm nguyên khối 30W</option><option value="AL40T">AL40T — Bóng trụ nhôm nguyên khối 40W</option><option value="AL50T">AL50T — Bóng trụ nhôm nguyên khối 50W</option><option value="AL60T">AL60T — Bóng trụ nhôm nguyên khối 60W</option><option value="OV70T">OV70T — Đèn led ovan 70W - 1,2m</option><option value="OV50T">OV50T — Đèn led ovan 50W - 1,2m</option><option value="BN40T">BN40T — Đèn led bán nguyệt 40W - 1,2m</option><option value="BN20T">BN20T — Đèn led bán nguyệt 0,6m</option><option value="CD20">CD20 — Cầu dao an toàn 20A</option><option value="CD30">CD30 — Cầu dao an toàn 30A</option><option value="CD40">CD40 — Cầu dao an toàn 40A</option><option value="A20">A20 — Aptomat 20A</option><option value="A30">A30 — Aptomat 30A</option><option value="A40">A40 — Aptomat 40A</option><option value="S20">S20 — Cầu dao an toàn tay đế sứ 20A</option><option value="S30">S30 — Cầu dao an toàn tay đế sứ 30A</option><option value="S60">S60 — Cầu dao an toàn tay đế sứ 60A</option><option value="BC1">BC1 — Bảng điện cầu chì 30A liền ổ cắm và 1 công tắc</option><option value="BC2">BC2 — Bảng điện cầu chì 30A liền ổ cắm và 2 công tắc</option><option value="BC3">BC3 — Bảng điện cầu chì 30A liền ổ cắm và 3 công tắc</option><option value="BA1">BA1 — Bảng điện cầu dao an toàn 30A liền ổ cắm và 1 công tắc</option><option value="BA2">BA2 — Bảng điện cầu dao an toàn 30A liền ổ cắm và 2 công tắc</option><option value="BA3">BA3 — Bảng điện cầu dao an toàn 30A liền ổ cắm và 3 công tắc</option><option value="TK3F">TK3F — Tắc kê 6 khía 3F màu trắng</option><option value="TK4F">TK4F — Tắc kê 6 khía 4F màu trắng</option><option value="TK5F">TK5F — Tắc kê 6 khía 5F màu trắng</option><option value="TK6F">TK6F — Tắc kê 6 khía 6F màu trắng</option><option value="TK7F">TK7F — Tắc kê 6 khía 7F màu trắng</option><option value="TK12F">TK12F — Tắc kê 6 khía 12F màu trắng</option><option value="TK14F">TK14F — Tắc kê 6 khía 14F màu trắng</option><option value="TK16F">TK16F — Tắc kê 6 khía 16F màu trắng</option><option value="TK3R">TK3R — Tắc kê 6 khía 3F đóng rời màu trắng</option><option value="HT5X">HT5X — Tắc kê hỏa tiễn 5F màu xanh</option><option value="HT5V">HT5V — Tắc kê hỏa tiễn 5F màu vàng</option><option value="T12X">T12X — Tắc kê trơn 12 màu xanh</option><option value="T14X">T14X — Tắc kê trơn 14 màu xanh</option><option value="TKB8T">TKB8T — Tắc kê khung bao trắng loại 8 x 80</option><option value="TKB10T">TKB10T — Tắc kê khung bao trắng loại 10 x 100</option><option value="TK12FA">TK12FA — Tắc kê 6 khía 12FA cao cấp màu trắng</option><option value="TK16FA">TK16FA — Tắc kê 6 khía 16FA cao cấp màu trắng</option><option value="HT3X">HT3X — Tắc kê hỏa tiễn 3F màu xanh</option><option value="TKR8X">TKR8X — Tắc kê râu 8*50 màu xanh</option><option value="ĐN1">ĐN1 — Bộ chia</option><option value="CB1">CB1 — Công tắc bảng điện</option><option value="CT1">CT1 — Công tắc quả nhót</option><option value="CT2">CT2 — Công tắc quả nhót</option><option value="CC1">CC1 — Cầu chì</option><option value="CA1">CA1 — Bộ chụp áp</option><option value="CT3">CT3 — Công tắc liền đui dài 2.5m</option><option value="CT5">CT5 — Công tắc liền đui dài 4.5m</option><option value="CT1A">CT1A — Công tắc liền đui dài 9.5m</option><option value="DT1">DT1 — Dây nguồn đa năng 4500W - 2.7m</option><option value="DT2">DT2 — Dây nguồn đa năng 4500W - 4.7m</option><option value="DT3">DT3 — Dây nguồn đa năng 4500W - 9.5m</option><option value="DA3">DA3 — Dây phích âm - 2.5m</option><option value="DA5">DA5 — Dây phích âm - 4.5m</option><option value="DA1A">DA1A — Dây phích âm - 9.5m</option><option value="DN2">DN2 — Dây nguồn đa năng 2200W - 1.8m</option><option value="DN1">DN1 — Dây nguồn đa năng 2200W - 1.8m</option><option value="DN">DN — Dây nguồn đa năng 2200W - 1.2m</option><option value="T41">T41 — Ổ thái 4 cửa đa năng chống cháy</option><option value="T42">T42 — Ổ thái 4 cửa đa năng chống cháy</option><option value="T43">T43 — Ổ thái 4 cửa đa năng chống cháy</option><option value="T34">T34 — Ổ thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="T34V">T34V — Ổ thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="T22">T22 — Ổ thái 2 cửa đa năng chống cháy, chống vỡ</option><option value="T23">T23 — Ổ thái 2 cửa đa năng chống cháy, chống vỡ</option><option value="T31">T31 — Ổ 3 cửa đa năng</option><option value="T32">T32 — Ổ 3 cửa đa năng chống cháy, chống vỡ</option><option value="T33">T33 — Ổ 3 cửa đa năng chống cháy, chống vỡ</option><option value="T32V">T32V — Ổ cắm thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="T33V">T33V — Ổ cắm thái 3 cửa đa năng chống cháy, chống vỡ</option><option value="TC43">TC43 — Ổ 4P1500W - 2.5m</option><option value="TC45">TC45 — Ổ 4P1500W - 4.5m</option><option value="TC4A">TC4A — Ổ 4P1500W - 9.5m</option><option value="TT43">TT43 — Ổ 4P1500W - 2.5m</option><option value="TT45">TT45 — Ổ 4P1500W - 4.5m</option><option value="TT4A">TT4A — Ổ 4P1500W - 9.5m</option><option value="TĐ43">TĐ43 — Ổ 4P1500W - 2.5m</option><option value="TĐ45">TĐ45 — Ổ 4P1500W - 4.5m</option><option value="TĐ4A">TĐ4A — Ổ 4P1500W - 9.5m</option><option value="TC33">TC33 — Ổ 3P1500W - 2.5m</option><option value="TC35">TC35 — Ổ 3P1500W - 4.5m</option><option value="TC3A">TC3A — Ổ 3P1500W - 9.5m</option><option value="TT33">TT33 — Ổ 3P1500W - 2.5m</option><option value="TT35">TT35 — Ổ 3P1500W - 4.5m</option><option value="TT3A">TT3A — Ổ 3P1500W - 9.5m</option><option value="TĐ33">TĐ33 — Ổ 3P1500W - 2.5m</option><option value="TĐ35">TĐ35 — Ổ 3P1500W - 4.5m</option><option value="TĐ3A">TĐ3A — Ổ 3P1500W - 9.5m</option><option value="T2C43">T2C43 — Ổ 4P3000W - 2.5m</option><option value="T2C45">T2C45 — Ổ 4P3000W - 4.5m</option><option value="T2C4A">T2C4A — Ổ 4P3000W - 9.5m</option><option value="T2T43">T2T43 — Ổ 4P3000W - 2.5m</option><option value="T2T45">T2T45 — Ổ 4P3000W - 4.5m</option><option value="T2T4A">T2T4A — Ổ 4P3000W - 9.5m</option><option value="T2Đ43">T2Đ43 — Ổ 4P3000W - 2.5m</option><option value="T2Đ45">T2Đ45 — Ổ 4P3000W - 4.5m</option><option value="T2Đ4A">T2Đ4A — Ổ 4P3000W - 9.5m</option><option value="T2C33">T2C33 — Ổ 3P3000W - 2.5m</option><option value="T2C35">T2C35 — Ổ 3P3000W - 4.5m</option><option value="T2C3A">T2C3A — Ổ 3P3000W - 9.5m</option><option value="T2T33">T2T33 — Ổ 3P3000W - 2.5m</option><option value="T2T35">T2T35 — Ổ 3P3000W - 4.5m</option><option value="T2T3A">T2T3A — Ổ 3P3000W - 9.5m</option><option value="T2Đ33">T2Đ33 — Ổ 3P3000W - 2.5m</option><option value="T2Đ35">T2Đ35 — Ổ 3P3000W - 4.5m</option><option value="T2Đ3A">T2Đ3A — Ổ 3P3000W - 9.5m</option><option value="C3D33">C3D33 — Ổ 3P3000W - 2.5m</option><option value="C3D35">C3D35 — Ổ 3P3000W - 4.5m</option><option value="C3D3A">C3D3A — Ổ 3P3000W - 9.5m</option><option value="T3D33">T3D33 — Ổ 3P3000W - 2.5m</option><option value="T3D35">T3D35 — Ổ 3P3000W - 4.5m</option><option value="T3D3A">T3D3A — Ổ 3P3000W - 9.5m</option><option value="C4D43">C4D43 — Ổ 3P3000W - 2.5m</option><option value="C4D45">C4D45 — Ổ 3P3000W - 4.5m</option><option value="C4D4A">C4D4A — Ổ 3P3000W - 9.5m</option><option value="T4D43">T4D43 — Ổ 3P3000W - 2.5m</option><option value="T4D45">T4D45 — Ổ 3P3000W - 4.5m</option><option value="T4D4A">T4D4A — Ổ 3P3000W - 9.5m</option><option value="OQ30T">OQ30T — Ổ cắm cuốn dây chịu tải P3000W - 3m</option><option value="OQ50T">OQ50T — Ổ cắm cuốn dây chịu tải P3000W - 5m</option><option value="OQ95T">OQ95T — Ổ cắm cuốn dây chịu tải P3000W - 9m</option><option value="OQ30V">OQ30V — Ổ cắm cuốn dây chịu tải P3000W - 3m</option><option value="OQ50V">OQ50V — Ổ cắm cuốn dây chịu tải P3000W - 5m</option><option value="OQ95V">OQ95V — Ổ cắm cuốn dây chịu tải P3000W - 9m</option><option value="T2T63">T2T63 — Ổ 6P3000W - 2.5m</option><option value="T2T65">T2T65 — Ổ 6P3000W - 4.5m</option><option value="T2T6A">T2T6A — Ổ 6P3000W - 9.5m</option><option value="T2C63">T2C63 — Ổ 6P3000W - 2.5m</option><option value="T2C65">T2C65 — Ổ 6P3000W - 4.5m</option><option value="T2C6A">T2C6A — Ổ 6P3000W - 9.5m</option><option value="TN2V">TN2V — Ổ 2P6000W</option><option value="TN2T">TN2T — Ổ 2P6000W</option><option value="TN3V">TN3V — Ổ 3P6000W</option><option value="TN3T">TN3T — Ổ 3P6000W</option><option value="TN4V">TN4V — Ổ 4P6000W</option><option value="TN4T">TN4T — Ổ 4P6000W</option><option value="TN6V">TN6V — Ổ 6P6000W</option><option value="TN6T">TN6T — Ổ 6P6000W</option><option value="TC2V">TC2V — Ổ 2P6000W</option><option value="TC2T">TC2T — Ổ 2P6000W</option><option value="TC3V">TC3V — Ổ 3P6000W</option><option value="TC3T">TC3T — Ổ 3P6000W</option><option value="TC4V">TC4V — Ổ 4P6000W</option><option value="TC4T">TC4T — Ổ 4P6000W</option><option value="TC6V">TC6V — Ổ 6P6000W</option><option value="TC6T">TC6T — Ổ 6P6000W</option><option value="VN1">VN1 — Đui vát nở</option><option value="P2T">P2T — Phích siêu chịu tải 6000W - 2 lớp</option><option value="P2C">P2C — Phích siêu chịu tải 6000W - 2 lớp</option><option value="P2N">P2N — Phích siêu chịu tải 6000W - 2 lớp</option><option value="P2TD">P2TD — Phích siêu chịu tải 6000W - 2 lớp, kiểu 2</option><option value="P2CD">P2CD — Phích cắm siêu chịu tải 6000W, 2 lớp, kiểu 2</option><option value="P1">P1 — Phích cắm siêu chịu tải 6000W, 1 lớp</option><option value="AC1">AC1 — Phích cắm âm, siêu chịu tải 6000W, 1 lớp</option><option value="AT1">AT1 — Phích cắm âm, siêu chịu tải 6000W, 1 lớp</option><option value="TP33">TP33 — Ổ 3P4500W - 2.5m</option><option value="TP35">TP35 — Ổ 3P4500W - 4.5m</option><option value="TP3A">TP3A — Đèn pin đội đầu TP-3A 2W</option><option value="TP43">TP43 — Ổ 4P4500W - 2.5m</option><option value="TP45">TP45 — Ổ 4P4500W - 4.5m</option><option value="TP4A">TP4A — Ổ 4P4500W - 9.5m</option><option value="TP63">TP63 — Ổ 6P4500W - 2.5m</option><option value="TP65">TP65 — Ổ 6P4500W - 4.5m</option><option value="TP6A">TP6A — Đèn pin đội đầu TP-6A 3W</option><option value="TG-LCS-IN">TG-LCS-IN — Lưỡi cắt sắt Inox TOLGA (hộp 50 cái)</option><option value="TG-VN21T">TG-VN21T — Vòi nước nhựa núm tròn Φ 21 TOLGA</option><option value="TG-VN27T">TG-VN27T — Vòi nước nhựa núm tròn Φ 27 TOLGA</option><option value="TG-VN21">TG-VN21 — Vòi nước nhựa Φ 21 TOLGA</option><option value="TG-VN27">TG-VN27 — Vòi nước nhựa Φ 27 TOLGA</option><option value="RO-BO3">RO-BO3 — Bộ 3 cốc lọc thô / lõi lọc RO</option><option value="RO-LOI4">RO-LOI4 — Dàn 4 lõi lọc chức năng RO</option><option value="RO-COC3">RO-COC3 — Bộ 3 cốc lọc 10 inch</option><option value="RO-BONG300">RO-BONG300 — Bông lọc / lõi cuộn RO (300m)</option><option value="RO-L1">RO-L1 — Lõi lọc PP 5 Micron AQUA</option><option value="RO-L2">RO-L2 — Lõi lọc GAC Than hoạt tính AQUA</option><option value="RO-L3">RO-L3 — Lõi lọc PP 1 Micron AQUA</option><option value="RO-OCB">RO-OCB — Lõi lọc OCB / Carbon Block</option><option value="RO-VANBA">RO-VANBA — Van bình áp lọc nước RO</option><option value="RO-APCAO">RO-APCAO — Van áp cao lọc nước RO</option><option value="RO-MANG">RO-MANG — Màng lọc RO</option><option value="RO-MANGV">RO-MANGV — Màng lọc RO cao cấp (hộp vàng)</option><option value="KE-MG">KE-MG — Chân kệ máy giặt</option><option value="KE-TL">KE-TL — Chân kệ tủ lạnh</option><option value="RO-BOM">RO-BOM — Bơm tăng áp lọc nước RO</option><option value="RO-ADAP">RO-ADAP — Nguồn Adapter bơm RO</option><option value="SOLAR-500">SOLAR-500 — Đèn pha Solar Light 500W IP67</option><option value="PHA-300">PHA-300 — Đèn pha LED 300W</option><option value="PHA-200">PHA-200 — Đèn pha LED 200W</option><option value="RO-FLOW">RO-FLOW — Van FLOW 300</option><option value="RO-CO5K">RO-CO5K — Cút nối nhanh lọc nước RO</option><option value="RO-KHOA">RO-KHOA — Khóa nước / van bi inox RO</option><option value="RO-VOI">RO-VOI — Vòi rửa máy lọc nước</option><option value="RO-BA32">RO-BA32 — Bình áp nhựa 3.2G TECOMEN</option><option value="RO-VANTU">RO-VANTU — Van điện từ 24VDC</option><option value="GAS-PQ68">GAS-PQ68 — Van điều áp gas PQ-68</option><option value="GAS-FW">GAS-FW — Van điều áp gas Fine Wave</option><option value="GAS-BEP6">GAS-BEP6 — Bếp gas công nghiệp 6 lò (68x54x10cm)</option><option value="GAS-DAY">GAS-DAY — Dây gas Yeon Young / cuộn</option><option value="BK-5F">BK-5F — Băng keo chống thấm Nano Top One 5F</option><option value="BK-10F">BK-10F — Băng keo chống thấm Nano Top One 10F</option><option value="BK-15F">BK-15F — Băng keo chống thấm Nano Top One 15F</option><option value="BK-20F">BK-20F — Băng keo chống thấm Nano Top One 20F</option><option value="KEO-NEN">KEO-NEN — Keo nến cây (1kg)</option><option value="DAO-98">DAO-98 — Dao rọc giấy &amp; lưỡi (mã 9.8)</option><option value="DAO-104">DAO-104 — Dao rọc giấy cam (mã 10.4)</option><option value="KE-XOAY">KE-XOAY — Đế kê góc xoay đa năng</option><option value="BTD-L">BTD-L — Bút thử điện (loại lớn)</option><option value="BTD-N">BTD-N — Bút thử điện (loại nhỏ)</option><option value="OW-68MC-E">OW-68MC-E — Bếp gas dương mặt kính OWANI 68MC (E)</option><option value="OW-68MC-F">OW-68MC-F — Bếp gas dương mặt kính OWANI 68MC (F)</option><option value="OW-BT2200">OW-BT2200 — Bếp từ đơn OWANI BT-2200</option><option value="BK-2F42">BK-2F42 — Băng keo trong 2F 42</option><option value="BK-4F8">BK-4F8 — Băng keo trong 4F 8</option><option value="DAY-RUT">DAY-RUT — Dây rút nhựa (1kg)</option><option value="BK-SIEUDINH">BK-SIEUDINH — Băng keo siêu dính BK</option><option value="TP2566">TP2566 — Máy ép chậm Tâm Phát TP 2566</option><option value="PT2688">PT2688 — Máy xịt rửa xe PT-2688 2800W</option><option value="PT2699">PT2699 — Máy xịt rửa xe PT-2699 2800W</option><option value="TP2L">TP2L — Ấm siêu tốc TP 2L (1500W)</option><option value="TP2626">TP2626 — Ấm siêu tốc TP 2626 (1500W)</option><option value="TP2688">TP2688 — Ấm siêu tốc TP 2688 (1500W)</option><option value="HS588A">HS588A — Quạt hơi nước 40L HS-588A</option><option value="HT1L">HT1L — Nồi cơm điện HATOCHI 1 lít</option><option value="HT12L">HT12L — Nồi cơm điện HATOCHI 1.2 lít</option><option value="HT18L">HT18L — Nồi cơm điện HATOCHI 1.8 lít</option><option value="HT18VIP">HT18VIP — Nồi cơm điện HATOCHI 1.8 lít VIP</option><option value="BTD2P">BTD2P — Bóng tích điện 2 pin 30W</option><option value="TP801">TP801 — Bóng tích điện TP801 50W</option><option value="TP802">TP802 — Bóng tích điện TP802 80W</option><option value="TPV8">TPV8 — Bóng tích điện TPV8 80W</option><option value="TPV12">TPV12 — Bóng tích điện TPV12 120W</option><option value="TP8386">TP8386 — Bóng tích điện TP8386 130W</option><option value="YQ3A">YQ3A — Đèn đội đầu YQ3A</option><option value="Y928">Y928 — Đèn đội đầu Y928</option><option value="ML3">ML3 — Đèn đội đầu ML3</option><option value="YQ6A">YQ6A — Đèn đội đầu YQ6A</option><option value="Y929">Y929 — Đèn đội đầu Y929</option><option value="DL7W3">DL7W3 — Đèn LED Downlight 7W 3 chế độ sáng</option><option value="SV-N">SV-N — Bóng sưởi hồng ngoại Sao Việt (Nhỏ)</option><option value="SV-L">SV-L — Bóng sưởi hồng ngoại Sao Việt (Lớn)</option><option value="LED-NHOT">LED-NHOT — Bóng LED quả nhót đỏ</option><option value="LED-1W">LED-1W — Bóng LED chanh / màu 1W</option><option value="LED-3W">LED-3W — Bóng LED chanh / màu 3W</option><option value="DD-5M">DD-5M — Dây đèn trang trí 5m</option><option value="DD-10M">DD-10M — Dây đèn trang trí 10m</option><option value="DUICB">DUICB — Đui đèn liền phích / cảm biến</option><option value="VM-80">VM-80 — Vợt muỗi sạc rời</option><option value="VM-89">VM-89 — Vợt muỗi</option><option value="TG-TV170">TG-TV170 — Tua vít 2 đầu 3 chức năng 6x170mm</option><option value="TG-BTV">TG-BTV — Bộ tua vít đa năng TOLGA</option><option value="TG-CD150">TG-CD150 — Tua vít 2 đầu cách điện 5x150mm</option><option value="TG-SBK">TG-SBK — Súng bắn keo TOLGA</option><option value="TG-BTD">TG-BTD — Bút thử điện đa năng TOLGA</option><option value="TG-TC3M">TG-TC3M — Thước cuộn TOLGA 3m x 19mm (1 mặt cao su)</option><option value="TG-TC5M1">TG-TC5M1 — Thước cuộn TOLGA 5m x 25mm (1 mặt cao su)</option><option value="TG-TC5M2">TG-TC5M2 — Thước cuộn TOLGA 5m x 25mm (2 mặt cao su)</option><option value="TG-TC75M1">TG-TC75M1 — Thước cuộn TOLGA 7.5m x 25mm (1 mặt cao su)</option><option value="TG-TC75M2">TG-TC75M2 — Thước cuộn TOLGA 7.5m x 25mm (2 mặt cao su)</option><option value="TG-TC10M1">TG-TC10M1 — Thước cuộn TOLGA 10m x 25mm (1 mặt cao su)</option><option value="TG-TC10M2">TG-TC10M2 — Thước cuộn TOLGA 10m x 25mm (2 mặt cao su)</option><option value="TG-LD07">TG-LD07 — Lưỡi dao rọc giấy TOLGA 0.7mm</option><option value="TG-DRG-C">TG-DRG-C — Dao rọc giấy TOLGA màu cam</option><option value="TG-KCC-C">TG-KCC-C — Kéo cắt cành TOLGA (cán cam)</option><option value="TG-KCC-B">TG-KCC-B — Kéo cắt cành TOLGA (thép/bạc)</option><option value="TG-CS1">TG-CS1 — Cạo sàn TOLGA (nhỏ)</option><option value="TG-CS2">TG-CS2 — Cạo sàn TOLGA (dài)</option><option value="TG-KG1">TG-KG1 — Khò ga TOLGA (loại đỏ)</option><option value="TG-KG2">TG-KG2 — Khò ga TOLGA (loại vàng)</option><option value="Ổ CẮM ĐA NĂNG">Ổ CẮM ĐA NĂNG — Ổ thái 2 cửa đa năng</option></select>
     </div>
     <div class="editor-field">
       <label>Tên sản phẩm</label>
@@ -11837,11 +11900,11 @@
         <input type="number" id="editDiscount" step="0.5" min="0" max="100" placeholder="Mặc định theo CK chung" oninput="updateEditorNetPreview()">
         <button type="button" class="btn-secondary" style="flex:0 0 auto;padding:8px 10px;" onclick="clearEditorDiscount()">Dùng CK chung</button>
       </div>
-      <div id="editNetPreview" style="margin-top:4px;font-size:0.76rem;color:var(--success);font-weight:700;">Tạm tính (CK chung 10%): 27.450 đ</div>
+      <div id="editNetPreview" style="margin-top:4px;font-size:0.76rem;color:var(--success);font-weight:700;">Tạm tính (CK chung 10%): Liên hệ báo giá</div>
     </div>
     <div class="editor-field">
       <label>Ảnh sản phẩm (chọn từ máy hoặc dán link ảnh)</label>
-      <div class="editor-preview" id="editImgPreview"><img src="https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/s33.jpg" onerror="this.parentElement.innerHTML='&lt;span style='font-size:0.75rem;color:#6b7280;'&gt;Không tải được ảnh (vẫn lưu đường dẫn)&lt;/span&gt;';"></div>
+      <div class="editor-preview" id="editImgPreview"><img src="https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/s32.jpg" onerror="this.parentElement.innerHTML='&lt;span style='font-size:0.75rem;color:#6b7280;'&gt;Không tải được ảnh (vẫn lưu đường dẫn)&lt;/span&gt;';"></div>
       <div style="display:flex;gap:6px;margin-bottom:6px;">
         <input type="text" id="editImgUrl" placeholder="VD: images/S33.jpg hoặc https://..." oninput="updatePreviewFromInput()">
         <label class="btn-icon" style="background:var(--secondary);white-space:nowrap;">
@@ -11958,7 +12021,7 @@
   </div>
 </div>
 
-<div class="toast" id="toast" style="display: none;">Đã xóa P40TH.</div>
+<div class="toast" id="toast" style="display: none;">Đăng nhập quản trị viên thành công!</div>
 
 <script>
 const PRODUCTS = [
@@ -12704,14 +12767,6 @@ const PRODUCTS = [
     "name": "Ổ thái 3 cửa đa năng chống cháy, chống vỡ",
     "spec": "Màu nâu | 1 SP/Hộp, 60 Hộp/Thùng",
     "price": 0,
-    "img": ""
-  },
-  {
-    "code": "T21",
-    "cat": "Ổ cắm không dây 3000W",
-    "name": "Ổ thái 2 cửa đa năng",
-    "spec": "Màu kem, đế đen | 20 SP/Hộp, 10 Hộp/Thùng",
-    "price": 14500,
     "img": ""
   },
   {
@@ -14353,6 +14408,15 @@ const PRODUCTS = [
     "spec": "Ống khò ga đa dụng",
     "price": 70000,
     "img": ""
+  },
+  {
+    "code": "Ổ CẮM ĐA NĂNG",
+    "cat": "Ổ cắm đa năng",
+    "name": "Ổ thái 2 cửa đa năng",
+    "spec": "Màu kem đế đen| 20 sp/1 hộp, 10 hộp/1 thùng",
+    "price": 14500,
+    "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T21.jpg",
+    "discountPct": 10
   }
 ];
 
@@ -14551,7 +14615,10 @@ function renderProducts() {
               ? `<button class="btn-add" onclick="updateQty('${p.code}', 1)">+ Chọn đặt</button>`
               : `<div class="qty-box">
                    <button onclick="updateQty('${p.code}', -1)">−</button>
-                   <span>${qty}</span>
+                   <input type="number" class="qty-input" inputmode="numeric" min="0" value="${qty}"
+  onfocus="this.select()"
+  onchange="setQty('${p.code}', this.value)">
+  
                    <button onclick="updateQty('${p.code}', 1)">+</button>
                  </div>`
             }
@@ -15276,7 +15343,148 @@ applyAdminState();
 initCats();
 renderProducts();
 loadCatalogFromServer();
+window.setQty = function(code, rawVal) {
+  let n = parseInt(String(rawVal || "").replace(/[^\d]/g, ""), 10);
+  if (isNaN(n) || n < 0) n = 0;
+
+  if (typeof cart === "object" && cart !== null) {
+    if (n === 0) {
+      delete cart[code];
+    } else {
+      cart[code] = n;
+    }
+  }
+
+  if (typeof saveCart === "function") saveCart();
+  if (typeof updateCartUI === "function") updateCartUI();
+  if (typeof renderCart === "function") renderCart();
+  if (typeof renderProducts === "function") renderProducts();
+};
+
 </script>
 
+<script>
+(function () {
+  const grid = document.getElementById("productGrid");
+  const catTabs = document.getElementById("catTabs");
+  const catSelect = document.getElementById("catSelect");
+  const sortSelect = document.getElementById("sortSelect");
+  const searchInput = document.getElementById("searchInput");
+  const countEl = document.getElementById("productCount");
+  if (!grid) return;
+
+  // Chụp toàn bộ thẻ gốc 1 lần để lọc/sắp xếp không mất dữ liệu
+  const initialCards = Array.from(grid.querySelectorAll(".card")).map((card, idx) => {
+    const code = (card.querySelector(".code")?.textContent || "").trim();
+    const cat = (card.querySelector(".badge-cat")?.textContent || "").trim();
+    const name = (card.querySelector(".name")?.textContent || "").trim();
+
+    // Lấy dòng "Sau CK..." nếu có, fallback sang "Giá sỉ:"
+    const lines = Array.from(card.querySelectorAll(".price-line"));
+    const netLine = lines.find(el => /sau ck/i.test(el.textContent)) || lines[0];
+    const priceText = netLine ? netLine.textContent : "";
+    const digits = priceText.replace(/[^\d]/g, "");
+    const priceNum = digits ? Number(digits) : Number.POSITIVE_INFINITY;
+
+    return { card, idx, code, cat, name, priceNum };
+  });
+
+  let activeCat = "Tất cả";
+
+  // Đổ danh mục duy nhất vào dropdown (tránh trùng như "Ổ cắm dây 3000W")
+  const uniqueCats = Array.from(new Set(initialCards.map(x => x.cat).filter(Boolean)));
+  if (catSelect) {
+    catSelect.innerHTML =
+      `<option value="Tất cả">Tất cả danh mục (${initialCards.length})</option>` +
+      uniqueCats.map(c => `<option value="${c.replace(/"/g, "&quot;")}">${c}</option>`).join("");
+  }
+
+  // Đồng bộ nút tab phía trên nếu tồn tại
+  if (catTabs) {
+    catTabs.querySelectorAll(".cat-btn").forEach(btn => {
+      const label = btn.textContent.trim();
+      btn.onclick = () => {
+        activeCat = label;
+        if (catSelect) catSelect.value = uniqueCats.includes(label) ? label : "Tất cả";
+        catTabs.querySelectorAll(".cat-btn").forEach(b => b.classList.toggle("active", b === btn));
+        applyCatalogView();
+      };
+    });
+  }
+
+  window.onCatSelectChange = function (val) {
+    activeCat = val;
+    if (catTabs) {
+      catTabs.querySelectorAll(".cat-btn").forEach(b => {
+        b.classList.toggle("active", b.textContent.trim() === val);
+      });
+    }
+    applyCatalogView();
+  };
+
+  window.applyCatalogView = function () {
+    const q = (searchInput?.value || "").trim().toLowerCase();
+    const sortMode = sortSelect?.value || "default";
+
+    let items = initialCards.filter(item => {
+      const okCat = activeCat === "Tất cả" || item.cat === activeCat;
+      const okSearch =
+        !q ||
+        item.code.toLowerCase().includes(q) ||
+        item.name.toLowerCase().includes(q) ||
+        item.cat.toLowerCase().includes(q);
+      return okCat && okSearch;
+    });
+
+    const byCode = (a, b) => a.code.localeCompare(b.code, "vi", { sensitivity: "base" });
+    const byName = (a, b) => a.name.localeCompare(b.name, "vi", { sensitivity: "base" });
+    const byCat = (a, b) => a.cat.localeCompare(b.cat, "vi", { sensitivity: "base" });
+
+    if (sortMode === "group_cat") {
+      items.sort((a, b) => byCat(a, b) || byCode(a, b));
+    } else if (sortMode === "price_asc") {
+      items.sort((a, b) => (a.priceNum - b.priceNum) || byCode(a, b));
+    } else if (sortMode === "price_desc") {
+      items.sort((a, b) => {
+        if (a.priceNum === Infinity && b.priceNum === Infinity) return byCode(a, b);
+        if (a.priceNum === Infinity) return 1;
+        if (b.priceNum === Infinity) return -1;
+        return (b.priceNum - a.priceNum) || byCode(a, b);
+      });
+    } else if (sortMode === "code_asc") {
+      items.sort(byCode);
+    } else if (sortMode === "name_asc") {
+      items.sort(byName);
+    } else {
+      items.sort((a, b) => a.idx - b.idx);
+    }
+
+    const frag = document.createDocumentFragment();
+    let lastCat = "";
+
+    items.forEach(item => {
+      if (sortMode === "group_cat" && activeCat === "Tất cả" && item.cat !== lastCat) {
+        lastCat = item.cat;
+        const catCount = items.filter(x => x.cat === item.cat).length;
+        const header = document.createElement("div");
+        header.className = "cat-section-header";
+        header.innerHTML = `<span>${item.cat}</span><span>${catCount} SP</span>`;
+        frag.appendChild(header);
+      }
+      frag.appendChild(item.card);
+    });
+
+    grid.innerHTML = "";
+    grid.appendChild(frag);
+
+    if (countEl) {
+      countEl.textContent =
+        activeCat === "Tất cả" && !q
+          ? `Hiển thị ${items.length} sản phẩm`
+          : `Hiển thị ${items.length} / ${initialCards.length} sản phẩm`;
+    }
+  };
+})();
+</script>
 
 </body></html>
