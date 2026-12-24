@@ -600,6 +600,41 @@
 <div class="toast" id="toast">Đã sao chép đơn hàng!</div>
 
 <script>
+  const API_BASE = "https://catalog-ap.thienanpham47s1.workers.dev";
+const ADMIN_TOKEN = "";
+
+async function apiLoadCatalog() {
+  const res = await fetch(`${API_BASE}/api/catalog`, { cache: "no-store" });
+  if (!res.ok) throw new Error(`GET catalog ${res.status}`);
+  return await res.json();
+}
+
+async function apiSaveCatalog(data) {
+  const headers = { "Content-Type": "application/json" };
+  if (ADMIN_TOKEN) headers.Authorization = `Bearer ${ADMIN_TOKEN}`;
+  const res = await fetch(`${API_BASE}/api/catalog`, {
+    method: "PUT",
+    headers,
+    body: JSON.stringify(data),
+  });
+  if (!res.ok) throw new Error(`PUT catalog ${res.status}`);
+}
+
+async function apiUploadImage(file, code = "item") {
+  const fd = new FormData();
+  fd.append("file", file);
+  fd.append("code", code);
+  const headers = {};
+  if (ADMIN_TOKEN) headers.Authorization = `Bearer ${ADMIN_TOKEN}`;
+  const res = await fetch(`${API_BASE}/api/upload`, {
+    method: "POST",
+    headers,
+    body: fd,
+  });
+  if (!res.ok) throw new Error(`UPLOAD ${res.status}`);
+  return await res.json();
+}
+
 const PRODUCTS = [
   // 6. Ổ đa năng chống cháy, chống vỡ, lõi sứ
   { code: "S32", cat: "Ổ cắm đa năng", name: "Ổ 3 cửa đa năng chống cháy, chống vỡ, lõi sứ", spec: "Màu trắng, đế trắng | 60sp/thùng", price: 0 },
