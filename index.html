@@ -89,24 +89,28 @@
       position: sticky;
       top: 108px;
       z-index: 40;
+      scroll-behavior: smooth;
     }
     .cats::-webkit-scrollbar { display: none; }
     .cat-btn {
-      white-space: nowrap;
-      border: 1px solid var(--border);
-      background: #f9fafb;
-      color: var(--text);
-      padding: 6px 12px;
-      border-radius: 20px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .cat-btn.active {
-      background: var(--secondary);
-      color: #fff;
-      border-color: var(--secondary);
-    }
+  white-space: nowrap;
+  border: 1px solid var(--border);
+  background: #f9fafb;
+  color: var(--text);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  scroll-margin-inline: 16px;
+}
+.cat-btn.active {
+  background: var(--secondary);
+  color: #fff;
+  border-color: var(--secondary);
+}
+
     .stats {
       padding: 8px 14px 4px;
       font-size: 0.78rem;
@@ -444,7 +448,7 @@
   <div class="header-top">
     <div class="brand">
       <h1>NPP HOÀNG KHANG - SUNNY XT</h1>
-      <p id="headerSaleInfo">Sale: Mai Hữu Phước • 0792 132 776 • Buôn Ma Thuột</p>
+
       <div class="sale-bar">
         <span>👤 Nhân viên Sale:</span>
         <select id="saleSelect" onchange="selectSale(this.value)"><option value="sale_1" selected="">Mai Hữu Phước (0792 132 776)</option><option value="sale_1798135867746">Trà (0397 803 947)</option></select>
@@ -477,7 +481,7 @@
   </div>
 </div>
 <div class="filter-sort-bar">
-  <select id="catSelect" aria-label="Chọn danh mục" onchange="onCatSelectChange(this.value)"><option value="Tất cả">Tất cả danh mục (236)</option><option value="Ổ cắm đa năng">Ổ cắm đa năng</option><option value="Phích cắm &amp; Đui đèn">Phích cắm &amp; Đui đèn</option><option value="Bóng trụ nhựa bọc nhôm">Bóng trụ nhựa bọc nhôm</option><option value="Bóng trụ nhôm đúc">Bóng trụ nhôm đúc</option><option value="Đèn LED Ovan &amp; Bán nguyệt">Đèn LED Ovan &amp; Bán nguyệt</option><option value="Aptomat &amp; Cầu dao">Aptomat &amp; Cầu dao</option><option value="Bảng điện">Bảng điện</option><option value="Tắc kê nhựa">Tắc kê nhựa</option><option value="Sản phẩm bổ trợ">Sản phẩm bổ trợ</option><option value="Dây nguồn &amp; Công tắc liền đui">Dây nguồn &amp; Công tắc liền đui</option><option value="Ổ cắm không dây 3000W">Ổ cắm không dây 3000W</option><option value="Ổ cắm dây 1500W">Ổ cắm dây 1500W</option><option value="Ổ cắm dây 3000W">Ổ cắm dây 3000W</option><option value="Ổ cắm cuốn dây 3000W">Ổ cắm cuốn dây 3000W</option><option value="Ổ cắm dây 3000W lõi sứ">Ổ cắm dây 3000W lõi sứ</option><option value="Ổ cắm 6000W lõi sứ">Ổ cắm 6000W lõi sứ</option><option value="Phích cắm siêu chịu tải">Phích cắm siêu chịu tải</option><option value="Ổ cắm dây 4500W lõi sứ">Ổ cắm dây 4500W lõi sứ</option><option value="Dụng cụ TOLGA">Dụng cụ TOLGA</option><option value="Vòi nước &amp; Phụ kiện">Vòi nước &amp; Phụ kiện</option><option value="Lọc nước RO">Lọc nước RO</option><option value="Bếp &amp; Thiết bị gas">Bếp &amp; Thiết bị gas</option><option value="Băng keo &amp; Keo">Băng keo &amp; Keo</option><option value="Dụng cụ cầm tay">Dụng cụ cầm tay</option><option value="Gia dụng Tâm Phát">Gia dụng Tâm Phát</option><option value="Máy xịt rửa xe">Máy xịt rửa xe</option><option value="Ấm siêu tốc">Ấm siêu tốc</option><option value="Quạt hơi nước">Quạt hơi nước</option><option value="Đèn tích điện &amp; Đội đầu">Đèn tích điện &amp; Đội đầu</option><option value="Đèn LED &amp; Bóng sưởi">Đèn LED &amp; Bóng sưởi</option><option value="Kệ &amp; Phụ kiện">Kệ &amp; Phụ kiện</option></select>
+  <select id="catSelect" aria-label="Chọn danh mục" onchange="onCatSelectChange(this.value)"><option value="Tất cả">Tất cả danh mục (234)</option><option value="Ổ cắm đa năng">Ổ cắm đa năng</option><option value="Phích cắm &amp; Đui đèn">Phích cắm &amp; Đui đèn</option><option value="Bóng trụ nhựa bọc nhôm">Bóng trụ nhựa bọc nhôm</option><option value="Bóng trụ nhôm đúc">Bóng trụ nhôm đúc</option><option value="Đèn LED Ovan &amp; Bán nguyệt">Đèn LED Ovan &amp; Bán nguyệt</option><option value="Aptomat &amp; Cầu dao">Aptomat &amp; Cầu dao</option><option value="Bảng điện">Bảng điện</option><option value="Tắc kê nhựa">Tắc kê nhựa</option><option value="Sản phẩm bổ trợ">Sản phẩm bổ trợ</option><option value="Dây nguồn &amp; Công tắc liền đui">Dây nguồn &amp; Công tắc liền đui</option><option value="Ổ cắm không dây 3000W">Ổ cắm không dây 3000W</option><option value="Ổ cắm dây 1500W">Ổ cắm dây 1500W</option><option value="Ổ cắm dây 3000W">Ổ cắm dây 3000W</option><option value="Ổ cắm cuốn dây 3000W">Ổ cắm cuốn dây 3000W</option><option value="Ổ cắm dây 3000W lõi sứ">Ổ cắm dây 3000W lõi sứ</option><option value="Ổ cắm 6000W lõi sứ">Ổ cắm 6000W lõi sứ</option><option value="Phích cắm siêu chịu tải">Phích cắm siêu chịu tải</option><option value="Ổ cắm dây 4500W lõi sứ">Ổ cắm dây 4500W lõi sứ</option><option value="Dụng cụ TOLGA">Dụng cụ TOLGA</option><option value="Vòi nước &amp; Phụ kiện">Vòi nước &amp; Phụ kiện</option><option value="Lọc nước RO">Lọc nước RO</option><option value="Bếp &amp; Thiết bị gas">Bếp &amp; Thiết bị gas</option><option value="Băng keo &amp; Keo">Băng keo &amp; Keo</option><option value="Dụng cụ cầm tay">Dụng cụ cầm tay</option><option value="Gia dụng Tâm Phát">Gia dụng Tâm Phát</option><option value="Máy xịt rửa xe">Máy xịt rửa xe</option><option value="Ấm siêu tốc">Ấm siêu tốc</option><option value="Quạt hơi nước">Quạt hơi nước</option><option value="Đèn tích điện &amp; Đội đầu">Đèn tích điện &amp; Đội đầu</option><option value="Đèn LED &amp; Bóng sưởi">Đèn LED &amp; Bóng sưởi</option><option value="Kệ &amp; Phụ kiện">Kệ &amp; Phụ kiện</option></select>
   <select id="sortSelect" aria-label="Sắp xếp hàng hoá" onchange="applyCatalogView()">
     <option value="default">Mặc định (thứ tự bảng)</option>
     <option value="group_cat">Gom theo danh mục (A → Z)</option>
@@ -9582,7 +9586,7 @@
   </div>
 </div>
 
-<div class="toast" id="toast" style="display: none;">Đã lưu TG-KG!</div>
+<div class="toast" id="toast" style="display: none;">Đăng nhập quản trị viên thành công!</div>
 
 <script>
 const PRODUCTS = [
@@ -11780,6 +11784,7 @@ function renderProducts() {
     `;
   }).join("");
   updateCartBar();
+if (typeof initCatScrollSync === 'function') initCatScrollSync();
 }
 
 function updateQty(code, delta) {
@@ -12637,6 +12642,111 @@ window.setQty = function(code, rawVal) {
     }
   };
 })();
+
+function updateStickyOffsets() {
+  const header = document.querySelector('header');
+  const catTabs = document.getElementById('catTabs');
+  if (!header || !catTabs) return;
+  catTabs.style.top = `${Math.max(0, Math.ceil(header.getBoundingClientRect().height) - 1)}px`;
+}
+
+let catScrollObserver = null;
+let isClickingCatTab = false;
+let clickUnlockTimer = null;
+
+function normalizeCatText(str) {
+  return (str || '').replace(/\s*\(\d+\)\s*$/, '').trim();
+}
+
+function scrollCatTabToCenter(catName) {
+  const catTabs = document.getElementById('catTabs');
+  if (!catTabs) return;
+  const targetName = normalizeCatText(catName);
+  let activeBtn = null;
+
+  catTabs.querySelectorAll('.cat-btn').forEach(btn => {
+    const match = normalizeCatText(btn.textContent) === targetName;
+    btn.classList.toggle('active', match);
+    if (match) activeBtn = btn;
+  });
+
+  if (activeBtn) {
+    const left = activeBtn.offsetLeft - (catTabs.clientWidth - activeBtn.clientWidth) / 2;
+    catTabs.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+  }
+}
+
+function initCatScrollSync() {
+  updateStickyOffsets();
+  if (catScrollObserver) catScrollObserver.disconnect();
+
+  const grid = document.getElementById('productGrid');
+  if (!grid) return;
+
+  const headers = Array.from(grid.querySelectorAll('.cat-section-header'));
+  const targets = headers.length ? headers : Array.from(grid.querySelectorAll('.card'));
+  if (!targets.length) return;
+
+  const headerH = document.querySelector('header')?.offsetHeight || 0;
+  const tabsH = document.getElementById('catTabs')?.offsetHeight || 0;
+
+  catScrollObserver = new IntersectionObserver(entries => {
+    if (isClickingCatTab) return;
+    const visible = entries
+      .filter(e => e.isIntersecting)
+      .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+    if (!visible.length) return;
+
+    const el = visible[0].target;
+    const catName = el.dataset.cat || el.querySelector('.badge-cat')?.textContent || el.textContent;
+    if (catName) scrollCatTabToCenter(catName);
+  }, { rootMargin: `-${headerH + tabsH + 12}px 0px -70% 0px`, threshold: 0 });
+
+  targets.forEach(item => catScrollObserver.observe(item));
+}
+
+document.getElementById('catTabs')?.addEventListener('click', e => {
+  const btn = e.target.closest('.cat-btn');
+  if (!btn) return;
+  isClickingCatTab = true;
+  scrollCatTabToCenter(btn.textContent);
+  clearTimeout(clickUnlockTimer);
+  clickUnlockTimer = setTimeout(() => { isClickingCatTab = false; }, 700);
+});
+
+window.addEventListener('load', initCatScrollSync);
+window.addEventListener('resize', updateStickyOffsets);
+
+function scrollCatalogToTop() {
+  const headerH = document.querySelector('header')?.offsetHeight || 0;
+  const tabsH = document.getElementById('catTabs')?.offsetHeight || 0;
+  const grid = document.getElementById('productGrid');
+  const anchor = document.querySelector('.stats') || grid;
+
+  const targetY = anchor
+    ? Math.max(0, anchor.getBoundingClientRect().top + window.scrollY - headerH - tabsH - 8)
+    : 0;
+
+  window.scrollTo({ top: targetY, behavior: 'instant' });
+}
+
+document.getElementById('catTabs')?.addEventListener('click', e => {
+  const btn = e.target.closest('.cat-btn');
+  if (!btn) return;
+
+  isClickingCatTab = true;
+  clearTimeout(clickUnlockTimer);
+
+  requestAnimationFrame(() => {
+    scrollCatalogToTop();
+    scrollCatTabToCenter(btn.textContent);
+  });
+
+  clickUnlockTimer = setTimeout(() => {
+    isClickingCatTab = false;
+  }, 800);
+});
+
 </script>
 
 </body></html>
