@@ -1,0 +1,1932 @@
+{
+  "exportedAt": "2026-12-30T17:24:27.853Z",
+  "catOrder": [
+    "Phích cắm & Đui đèn",
+    "Phích cắm siêu chịu tải",
+    "Ổ cắm không dây 3000W",
+    "Ổ cắm đa năng",
+    "Dây nguồn & Công tắc đui",
+    "Bổ trợ & Phụ kiện điện",
+    "Bảng điện",
+    "Bóng trụ nhựa bọc nhôm",
+    "Bóng trụ nhôm đúc",
+    "Ổ cắm siêu chịu tải 6000W",
+    "Ổ cắm siêu chịu tải 8000W",
+    "Ổ cắm liền dây 1500W",
+    "Ổ cắm liền dây 3000W Có Công Tắc",
+    "Ổ cắm liền dây 3000W",
+    "Ổ cắm liền dây 4500W",
+    "Ổ cắm cuốn dây 3000W",
+    "Đèn âm trần & Ovan",
+    "Aptomat & Cầu dao",
+    "MCB - RCBO - MCCB",
+    "Bóng tích điện & Đèn đội đầu",
+    "Gia dụng & Ấm siêu tốc",
+    "Máy rửa xe & Máy ép chậm",
+    "Phụ kiện lọc nước",
+    "Dây & Van Gas",
+    "Kệ & Phụ kiện"
+  ],
+  "products": [
+    {
+      "id": "sp-1798648204392",
+      "code": "T2Đ4A",
+      "name": "Ổ 4P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 132000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2Đ43.jpg"
+    },
+    {
+      "id": "sp-1798648124574",
+      "code": "T2T45",
+      "name": "Ổ 4P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 105000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T43.jpg"
+    },
+    {
+      "id": "sp-1798648011634",
+      "code": "T2C4A",
+      "name": "Ổ 4P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 166000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C43.jpg"
+    },
+    {
+      "id": "sp-1798647964279",
+      "code": "T2C43",
+      "name": "Ổ 4P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 83000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C43.jpg"
+    },
+    {
+      "id": "sp-1798647912540",
+      "code": "T2Đ33",
+      "name": "Ổ 3P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2Đ35.jpg"
+    },
+    {
+      "id": "sp-1798647789699",
+      "code": "T2T3A",
+      "name": "Ổ 3P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 143000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T35.jpg"
+    },
+    {
+      "id": "sp-1798647756099",
+      "code": "T2T33",
+      "name": "Ổ 3P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 65000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T35.jpg"
+    },
+    {
+      "id": "sp-1798647673036",
+      "code": "T3D33",
+      "name": "Ổ 3P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu , mặt vàng | 20sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T3D33.jpg"
+    },
+    {
+      "id": "sp-1798647612114",
+      "code": "C3D3A",
+      "name": "Ổ 3P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 214000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/C3D33.jpg"
+    },
+    {
+      "id": "sp-1798647586996",
+      "code": "C3D35",
+      "name": "Ổ 3P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 139000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/C3D33.jpg"
+    },
+    {
+      "id": "sp-1798647528085",
+      "code": "C3D33",
+      "name": "Ổ 3P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 112000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/C3D33.jpg"
+    },
+    {
+      "id": "sp-1798645934384",
+      "code": "TĐ4A",
+      "name": "Ổ 4P1500W dây 9.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 119000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TĐ43.jpg"
+    },
+    {
+      "id": "sp-1798645889105",
+      "code": "TĐ45",
+      "name": "Ổ 4P1500W dây 4.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TĐ43.jpg"
+    },
+    {
+      "id": "sp-1798645708404",
+      "code": "TĐ43",
+      "name": "Ổ 4P1500W dây 2.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 70000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TĐ43.jpg"
+    },
+    {
+      "id": "sp-1798645648051",
+      "code": "TT4A",
+      "name": "Ổ 4P1500W dây 9.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 119000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TT45.jpg"
+    },
+    {
+      "id": "sp-1798645542721",
+      "code": "TT43",
+      "name": "Ổ 4P1500W dây 2.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 75000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TT45.jpg"
+    },
+    {
+      "id": "sp-1798645430436",
+      "code": "TĐ35",
+      "name": "Ổ 3P1500W dây 4.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 80000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TĐ3A.jpg"
+    },
+    {
+      "id": "sp-1798645335329",
+      "code": "TĐ33",
+      "name": "Ổ 3P1500W dây 2.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 61000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TĐ3A.jpg"
+    },
+    {
+      "id": "sp-1798643677830",
+      "code": "TĐ1",
+      "name": "Đui treo",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu đen | 100sp/thùng",
+      "price": 6300,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TĐ1.jpg"
+    },
+    {
+      "id": "sp-1",
+      "code": "S32",
+      "name": "Ổ 3 cửa đa năng chống cháy, chống vỡ, lõi sứ",
+      "cat": "Ổ cắm đa năng",
+      "spec": "Màu trắng, đế trắng | 60sp/thùng",
+      "price": 30500,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/s32.jpg"
+    },
+    {
+      "id": "sp-2",
+      "code": "S33",
+      "name": "Ổ 3 cửa đa năng chống cháy, chống vỡ, lõi sứ",
+      "cat": "Ổ cắm đa năng",
+      "spec": "Màu trắng, đế cam | 60sp/thùng",
+      "price": 30500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/s33.jpg"
+    },
+    {
+      "id": "sp-3",
+      "code": "S42",
+      "name": "Ổ 4 cửa đa năng chống cháy, chống vỡ, lõi sứ",
+      "cat": "Ổ cắm đa năng",
+      "spec": "Màu trắng, đế trắng | 60sp/thùng",
+      "price": 38500,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/s42.jpg"
+    },
+    {
+      "id": "sp-4",
+      "code": "S43",
+      "name": "Ổ 4 cửa đa năng chống cháy, chống vỡ, lõi sứ",
+      "cat": "Ổ cắm đa năng",
+      "spec": "Màu trắng, đế cam | 60sp/thùng",
+      "price": 38500,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/s43.jpg"
+    },
+    {
+      "id": "sp-6",
+      "code": "P40TD",
+      "name": "Phích cắm φ4",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu trắng | 300sp/thùng",
+      "price": 3900,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P40TD.jpg"
+    },
+    {
+      "id": "sp-8",
+      "code": "P40ND",
+      "name": "Phích cắm φ4",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu nâu | 300sp/thùng",
+      "price": 4800,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P40ND.jpg"
+    },
+    {
+      "id": "sp-15",
+      "code": "TT1",
+      "name": "Đui treo",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu trắng | 100sp/thùng",
+      "price": 5100,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TT1.jpg"
+    },
+    {
+      "id": "sp-17",
+      "code": "VT1",
+      "name": "Đui vát nở",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu trắng | 50sp/thùng",
+      "price": 6200,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/VT1.jpg"
+    },
+    {
+      "id": "sp-20",
+      "code": "D01",
+      "name": "Đui vát đa năng",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu trắng | 50sp/thùng",
+      "price": 7500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/Đ01.jpg"
+    },
+    {
+      "id": "sp-22",
+      "code": "PA1",
+      "name": "Đầu nối âm ABS",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu trắng | 300sp/thùng",
+      "price": 5800,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/PA1.jpg"
+    },
+    {
+      "id": "sp-23",
+      "code": "PA2",
+      "name": "Đầu nối âm PC",
+      "cat": "Phích cắm & Đui đèn",
+      "spec": "Màu nâu | 300sp/thùng",
+      "price": 6500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/PA2.jpg"
+    },
+    {
+      "id": "sp-26",
+      "code": "NN05T",
+      "name": "Bóng trụ nhựa bọc nhôm 5W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 48sp/thùng",
+      "price": 23650,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN05T.jpg"
+    },
+    {
+      "id": "sp-28",
+      "code": "NN10T",
+      "name": "Bóng trụ nhựa bọc nhôm 10W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 48sp/thùng",
+      "price": 30250,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN10T.jpg"
+    },
+    {
+      "id": "sp-30",
+      "code": "NN15T",
+      "name": "Bóng trụ nhựa bọc nhôm 15W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 48sp/thùng",
+      "price": 36850,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN15T.jpg"
+    },
+    {
+      "id": "sp-31",
+      "code": "NN20T",
+      "name": "Bóng trụ nhựa bọc nhôm 20W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 48sp/thùng",
+      "price": 42500,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN20T.jpg"
+    },
+    {
+      "id": "sp-32",
+      "code": "NN30T",
+      "name": "Bóng trụ nhựa bọc nhôm 30W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 51500,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN30T.jpg"
+    },
+    {
+      "id": "sp-33",
+      "code": "NN40T",
+      "name": "Bóng trụ nhựa bọc nhôm 40W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 78500,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN40T.jpg"
+    },
+    {
+      "id": "sp-34",
+      "code": "NN50T",
+      "name": "Bóng trụ nhựa bọc nhôm 50W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 91000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN50T.jpg"
+    },
+    {
+      "id": "sp-35",
+      "code": "NN60T",
+      "name": "Bóng trụ nhựa bọc nhôm 60W",
+      "cat": "Bóng trụ nhựa bọc nhôm",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 106000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/NN60T.jpg"
+    },
+    {
+      "id": "sp-36",
+      "code": "AL20T",
+      "name": "Bóng trụ nhôm đúc nguyên khối 20W",
+      "cat": "Bóng trụ nhôm đúc",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 91500,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AL20T.jpg"
+    },
+    {
+      "id": "sp-37",
+      "code": "AL30T",
+      "name": "Bóng trụ nhôm đúc nguyên khối 30W",
+      "cat": "Bóng trụ nhôm đúc",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 118500,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AL30T.jpg"
+    },
+    {
+      "id": "sp-38",
+      "code": "AL40T",
+      "name": "Bóng trụ nhôm đúc nguyên khối 40W",
+      "cat": "Bóng trụ nhôm đúc",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 157000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AL40T.jpg"
+    },
+    {
+      "id": "sp-39",
+      "code": "AL50T",
+      "name": "Bóng trụ nhôm đúc nguyên khối 50W",
+      "cat": "Bóng trụ nhôm đúc",
+      "spec": "Ánh sáng trắng | 24sp/thùng",
+      "price": 185000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AL50T.jpg"
+    },
+    {
+      "id": "sp-41",
+      "code": "AT9V",
+      "name": "Đèn âm trần viền vàng",
+      "cat": "Đèn âm trần & Ovan",
+      "spec": "3 chế độ ánh sáng | 40sp/thùng",
+      "price": 87000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AT9V.jpg"
+    },
+    {
+      "id": "sp-44",
+      "code": "OV70T",
+      "name": "Đèn LED Ovan 70W - 1.2m",
+      "cat": "Đèn âm trần & Ovan",
+      "spec": "Ánh sáng trắng | 20sp/thùng",
+      "price": 230000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/OV70T.jpg"
+    },
+    {
+      "id": "sp-46",
+      "code": "BN40T",
+      "name": "Đèn LED bán nguyệt 40W - 1.2m",
+      "cat": "Đèn âm trần & Ovan",
+      "spec": "Ánh sáng trắng | 20sp/thùng",
+      "price": 177000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BN40T.jpg"
+    },
+    {
+      "id": "sp-47",
+      "code": "BN20T",
+      "name": "Đèn LED bán nguyệt - 0.6m",
+      "cat": "Đèn âm trần & Ovan",
+      "spec": "Ánh sáng trắng | 20sp/thùng",
+      "price": 125000,
+      "discount": 25,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BN40T.jpg"
+    },
+    {
+      "id": "sp-48",
+      "code": "ST3VC",
+      "name": "Ổ 3P8000W có màng che",
+      "cat": "Ổ cắm siêu chịu tải 8000W",
+      "spec": "Màu cam, mặt vàng | 40sp/thùng",
+      "price": 52000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/ST3VC.jpg"
+    },
+    {
+      "id": "sp-52",
+      "code": "ST4VC",
+      "name": "Ổ 4P8000W có màng che",
+      "cat": "Ổ cắm siêu chịu tải 8000W",
+      "spec": "Màu cam, mặt vàng | 40sp/thùng",
+      "price": 64000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/ST4VC.jpg"
+    },
+    {
+      "id": "sp-56",
+      "code": "TC2V",
+      "name": "Ổ 2P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt vàng | 40sp/thùng",
+      "price": 35500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC2V.jpg"
+    },
+    {
+      "id": "sp-57",
+      "code": "TC2T",
+      "name": "Ổ 2P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt trắng | 40sp/thùng",
+      "price": 35500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC2T.jpg"
+    },
+    {
+      "id": "sp-58",
+      "code": "TC3V",
+      "name": "Ổ 3P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt vàng | 40sp/thùng",
+      "price": 42700,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC3V.jpg"
+    },
+    {
+      "id": "sp-59",
+      "code": "TC3T",
+      "name": "Ổ 3P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt trắng | 40sp/thùng",
+      "price": 42700,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC3T.jpg"
+    },
+    {
+      "id": "sp-60",
+      "code": "TC4V",
+      "name": "Ổ 4P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt vàng | 40sp/thùng",
+      "price": 52700,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC4V.jpg"
+    },
+    {
+      "id": "sp-61",
+      "code": "TC4T",
+      "name": "Ổ 4P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt trắng | 40sp/thùng",
+      "price": 52700,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC4T.jpg"
+    },
+    {
+      "id": "sp-62",
+      "code": "TC6V",
+      "name": "Ổ 6P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 76300,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC6V.jpg"
+    },
+    {
+      "id": "sp-63",
+      "code": "TC6T",
+      "name": "Ổ 6P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu cam, mặt trắng | 20sp/thùng",
+      "price": 76300,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TC6T.jpg"
+    },
+    {
+      "id": "sp-64",
+      "code": "TN2V",
+      "name": "Ổ 2P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt vàng | 40sp/thùng",
+      "price": 43500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN2V.jpg"
+    },
+    {
+      "id": "sp-65",
+      "code": "TN2T",
+      "name": "Ổ 2P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt trắng | 40sp/thùng",
+      "price": 43500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN2T.jpg"
+    },
+    {
+      "id": "sp-66",
+      "code": "TN3V",
+      "name": "Ổ 3P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt vàng | 40sp/thùng",
+      "price": 50500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN3V.jpg"
+    },
+    {
+      "id": "sp-67",
+      "code": "TN3T",
+      "name": "Ổ 3P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt trắng | 40sp/thùng",
+      "price": 50500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN3T.jpg"
+    },
+    {
+      "id": "sp-68",
+      "code": "TN4V",
+      "name": "Ổ 4P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt vàng | 40sp/thùng",
+      "price": 60000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN4V.jpg"
+    },
+    {
+      "id": "sp-69",
+      "code": "TN4T",
+      "name": "Ổ 4P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt trắng | 40sp/thùng",
+      "price": 60000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN4T.jpg"
+    },
+    {
+      "id": "sp-70",
+      "code": "TN6V",
+      "name": "Ổ 6P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt vàng | 20sp/thùng",
+      "price": 84000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN6V.jpg"
+    },
+    {
+      "id": "sp-71",
+      "code": "TN6T",
+      "name": "Ổ 6P6000W lõi sứ",
+      "cat": "Ổ cắm siêu chịu tải 6000W",
+      "spec": "Màu nâu, mặt trắng | 20sp/thùng",
+      "price": 84000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TN6T.jpg"
+    },
+    {
+      "code": "TP33",
+      "cat": "Ổ cắm liền dây 4500W",
+      "name": "Ổ 3P4500W lõi sứ dây 2.5m",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 115000,
+      "id": "sp-72",
+      "img": ""
+    },
+    {
+      "id": "sp-73",
+      "code": "TP35",
+      "name": "Ổ 3P4500W lõi sứ dây 4.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 145000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP33.jpg"
+    },
+    {
+      "id": "sp-74",
+      "code": "TP3A",
+      "name": "Ổ 3P4500W lõi sứ dây 9.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 220000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP33.jpg"
+    },
+    {
+      "id": "sp-75",
+      "code": "TP43",
+      "name": "Ổ 4P4500W lõi sứ dây 2.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 135000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP43.jpg"
+    },
+    {
+      "id": "sp-76",
+      "code": "TP45",
+      "name": "Ổ 4P4500W lõi sứ dây 4.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 175000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP43.jpg"
+    },
+    {
+      "id": "sp-77",
+      "code": "TP4A",
+      "name": "Ổ 4P4500W lõi sứ dây 9.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 20sp/thùng",
+      "price": 230000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP43.jpg"
+    },
+    {
+      "id": "sp-78",
+      "code": "TP63",
+      "name": "Ổ 6P4500W lõi sứ dây 2.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 10sp/thùng",
+      "price": 163000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP63.jpg"
+    },
+    {
+      "id": "sp-79",
+      "code": "TP65",
+      "name": "Ổ 6P4500W lõi sứ dây 4.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 10sp/thùng",
+      "price": 188000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP63.jpg"
+    },
+    {
+      "id": "sp-80",
+      "code": "TP6A",
+      "name": "Ổ 6P4500W lõi sứ dây 9.5m",
+      "cat": "Ổ cắm liền dây 4500W",
+      "spec": "Màu cam, mặt vàng | 10sp/thùng",
+      "price": 243000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP63.jpg"
+    },
+    {
+      "id": "sp-88",
+      "code": "T2T63",
+      "name": "Ổ 6P3000W lõi sứ dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 115500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T63.jpg"
+    },
+    {
+      "id": "sp-89",
+      "code": "T2T65",
+      "name": "Ổ 6P3000W lõi sứ dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 143000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T63.jpg"
+    },
+    {
+      "id": "sp-91",
+      "code": "T2C63",
+      "name": "Ổ 6P3000W lõi sứ dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu cam | 10sp/thùng",
+      "price": 121600,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C63.jpg"
+    },
+    {
+      "id": "sp-92",
+      "code": "T2C65",
+      "name": "Ổ 6P3000W lõi sứ dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu cam | 10sp/thùng",
+      "price": 150000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C63.jpg"
+    },
+    {
+      "id": "sp-93",
+      "code": "T2C6A",
+      "name": "Ổ 6P3000W lõi sứ dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu cam | 10sp/thùng",
+      "price": 214000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C63.jpg"
+    },
+    {
+      "id": "sp-94",
+      "code": "T2C33",
+      "name": "Ổ 3P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 76000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C33.jpg"
+    },
+    {
+      "id": "sp-95",
+      "code": "T2C35",
+      "name": "Ổ 3P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 100000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C33.jpg"
+    },
+    {
+      "id": "sp-96",
+      "code": "T2C3A",
+      "name": "Ổ 3P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 156000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C33.jpg"
+    },
+    {
+      "id": "sp-97",
+      "code": "T2T35",
+      "name": "Ổ 3P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 89000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T35.jpg"
+    },
+    {
+      "id": "sp-98",
+      "code": "T2Đ35",
+      "name": "Ổ 3P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 85000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2Đ35.jpg"
+    },
+    {
+      "id": "sp-99",
+      "code": "T2Đ3A",
+      "name": "Ổ 3P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 132000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2Đ35.jpg"
+    },
+    {
+      "id": "sp-100",
+      "code": "T2C45",
+      "name": "Ổ 4P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 107000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2C43.jpg"
+    },
+    {
+      "id": "sp-101",
+      "code": "T2T43",
+      "name": "Ổ 4P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 82000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T43.jpg"
+    },
+    {
+      "id": "sp-102",
+      "code": "T2T4A",
+      "name": "Ổ 4P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 137000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2T43.jpg"
+    },
+    {
+      "id": "sp-103",
+      "code": "T2Đ43",
+      "name": "Ổ 4P3000W dây 2.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 77000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2Đ43.jpg"
+    },
+    {
+      "id": "sp-104",
+      "code": "T2Đ45",
+      "name": "Ổ 4P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W Có Công Tắc",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 100000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T2Đ43.jpg"
+    },
+    {
+      "id": "sp-105",
+      "code": "T3D35",
+      "name": "Ổ 3P3000W dây 4.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu trắng, mặt vàng | 20sp/thùng",
+      "price": 139000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T3D33.jpg"
+    },
+    {
+      "id": "sp-106",
+      "code": "T3D3A",
+      "name": "Ổ 3P3000W dây 9.5m",
+      "cat": "Ổ cắm liền dây 3000W",
+      "spec": "Màu trắng, mặt vàng | 20sp/thùng",
+      "price": 214000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T3D33.jpg"
+    },
+    {
+      "id": "sp-110",
+      "code": "TT33",
+      "name": "Ổ 3P1500W dây 2.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 67000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TT33.jpg"
+    },
+    {
+      "id": "sp-111",
+      "code": "TT35",
+      "name": "Ổ 3P1500W dây 4.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 85000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TT33.jpg"
+    },
+    {
+      "id": "sp-112",
+      "code": "TT3A",
+      "name": "Ổ 3P1500W dây 9.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 115000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TT33.jpg"
+    },
+    {
+      "id": "sp-113",
+      "code": "TĐ3A",
+      "name": "Ổ 3P1500W dây 9.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu đen | 20sp/thùng",
+      "price": 110000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TĐ3A.jpg"
+    },
+    {
+      "id": "sp-114",
+      "code": "TT45",
+      "name": "Ổ 4P1500W dây 4.5m",
+      "cat": "Ổ cắm liền dây 1500W",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 89000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TT45.jpg"
+    },
+    {
+      "id": "sp-115",
+      "code": "OQ30T",
+      "name": "Ổ cắm cuốn dây chịu tải P3000W - 3m",
+      "cat": "Ổ cắm cuốn dây 3000W",
+      "spec": "Màu cam, mặt trắng | 10sp/thùng",
+      "price": 115000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/OQ30T.jpg"
+    },
+    {
+      "id": "sp-116",
+      "code": "OQ50T",
+      "name": "Ổ cắm cuốn dây chịu tải P3000W - 5m",
+      "cat": "Ổ cắm cuốn dây 3000W",
+      "spec": "Màu cam, mặt trắng | 10sp/thùng",
+      "price": 138000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/OQ30T.jpg"
+    },
+    {
+      "id": "sp-117",
+      "code": "OQ95T",
+      "name": "Ổ cắm cuốn dây chịu tải P3000W - 9m",
+      "cat": "Ổ cắm cuốn dây 3000W",
+      "spec": "Màu cam, mặt trắng | 10sp/thùng",
+      "price": 208000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/OQ30T.jpg"
+    },
+    {
+      "id": "sp-118",
+      "code": "OQ30V",
+      "name": "Ổ cắm cuốn dây chịu tải P3000W - 3m",
+      "cat": "Ổ cắm cuốn dây 3000W",
+      "spec": "Màu cam, mặt vàng | 10sp/thùng",
+      "price": 115000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/OQ30V.jpg"
+    },
+    {
+      "id": "sp-119",
+      "code": "OO50V",
+      "name": "Ổ cắm cuốn dây chịu tải P3000W - 5m",
+      "cat": "Ổ cắm cuốn dây 3000W",
+      "spec": "Màu cam, mặt vàng | 10sp/thùng",
+      "price": 138000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/OQ30V.jpg"
+    },
+    {
+      "id": "sp-120",
+      "code": "OO95V",
+      "name": "Ổ cắm cuốn dây chịu tải P3000W - 9m",
+      "cat": "Ổ cắm cuốn dây 3000W",
+      "spec": "Màu cam, mặt vàng | 10sp/thùng",
+      "price": 208000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/OQ30V.jpg"
+    },
+    {
+      "id": "sp-121",
+      "code": "T21",
+      "name": "Ổ thái 2 cửa đa năng",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu kem, đế đen | 20sp/hộp, 10 hộp/thùng",
+      "price": 14500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T21.jpg"
+    },
+    {
+      "id": "sp-122",
+      "code": "T22",
+      "name": "Ổ thái 2 cửa đa năng chống cháy, chống vỡ",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu trắng | 20sp/hộp, 10 hộp/thùng",
+      "price": 14500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T22.jpg"
+    },
+    {
+      "id": "sp-124",
+      "code": "T31",
+      "name": "Ổ 3 cửa đa năng",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu kem, đế đen | 20sp/hộp, 10 hộp/thùng",
+      "price": 17500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T31.jpg"
+    },
+    {
+      "id": "sp-125",
+      "code": "T32",
+      "name": "Ổ 3 cửa đa năng chống cháy, chống vỡ",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu trắng | 20sp/hộp, 10 hộp/thùng",
+      "price": 17500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T32.jpg"
+    },
+    {
+      "id": "sp-126",
+      "code": "T33",
+      "name": "Ổ 3 cửa đa năng chống cháy, chống vỡ",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu trắng, đế cam | 20sp/hộp, 10 hộp/thùng",
+      "price": 18500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T33.jpg"
+    },
+    {
+      "id": "sp-129",
+      "code": "T34",
+      "name": "Ổ thái 3 cửa đa năng chống cháy, chống vỡ",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu nâu | 20sp/hộp, 10 hộp/thùng",
+      "price": 22200,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T34.jpg"
+    },
+    {
+      "id": "sp-131",
+      "code": "T41",
+      "name": "Ổ thái 4 cửa đa năng chống cháy",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu kem, đế đen | 1sp/hộp, 60 hộp/thùng",
+      "price": 31600,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T41.jpg"
+    },
+    {
+      "id": "sp-132",
+      "code": "T42",
+      "name": "Ổ thái 4 cửa đa năng chống cháy",
+      "cat": "Ổ cắm không dây 3000W",
+      "spec": "Màu trắng | 1sp/hộp, 60 hộp/thùng",
+      "price": 32700,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/T42.jpg"
+    },
+    {
+      "id": "sp-134",
+      "code": "P2T",
+      "name": "Phích siêu chịu tải 6000W - 2 lớp",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu trắng | 50sp/hộp, 400sp/thùng",
+      "price": 9300,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P2T.jpg"
+    },
+    {
+      "id": "sp-135",
+      "code": "P2C",
+      "name": "Phích siêu chịu tải 6000W - 2 lớp",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu cam | 50sp/hộp, 400sp/thùng",
+      "price": 9300,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P2C.jpg"
+    },
+    {
+      "id": "sp-136",
+      "code": "P2N",
+      "name": "Phích siêu chịu tải 6000W - 2 lớp",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu nâu | 50sp/hộp, 400sp/thùng",
+      "price": 12500,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P2N.jpg"
+    },
+    {
+      "id": "sp-137",
+      "code": "P2TD",
+      "name": "Phích siêu chịu tải 6000W - 2 lớp kiểu 2",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu trắng | 50sp/hộp, 400sp/thùng",
+      "price": 8900,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P2TD.jpg"
+    },
+    {
+      "id": "sp-138",
+      "code": "P2CD",
+      "name": "Phích siêu chịu tải 6000W - 2 lớp kiểu 2",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu cam | 50sp/hộp, 400sp/thùng",
+      "price": 8900,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P2CD.jpg"
+    },
+    {
+      "id": "sp-139",
+      "code": "P1",
+      "name": "Phích cắm siêu chịu tải 6000W - 1 lớp",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu tím mận | 50sp/hộp, 400sp/thùng",
+      "price": 9600,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/P1.jpg"
+    },
+    {
+      "id": "sp-140",
+      "code": "AC1",
+      "name": "Phích cắm âm siêu chịu tải 6000W 1 lớp",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu cam | 50sp/hộp, 200sp/thùng",
+      "price": 13000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AC1.jpg"
+    },
+    {
+      "id": "sp-141",
+      "code": "AT1",
+      "name": "Phích cắm âm siêu chịu tải 6000W 1 lớp",
+      "cat": "Phích cắm siêu chịu tải",
+      "spec": "Màu tím mận | 50sp/hộp, 200sp/thùng",
+      "price": 13000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AT1.jpg"
+    },
+    {
+      "id": "sp-142",
+      "code": "CT3",
+      "name": "Công tắc liền đui dài 2.5m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 33500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CT3.jpg"
+    },
+    {
+      "id": "sp-143",
+      "code": "CT5",
+      "name": "Công tắc liền đui dài 4.5m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 47000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CT3.jpg"
+    },
+    {
+      "id": "sp-144",
+      "code": "CT1A",
+      "name": "Công tắc liền đui dài 9.5m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 86500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CT3.jpg"
+    },
+    {
+      "id": "sp-145",
+      "code": "DT1",
+      "name": "Dây nguồn đa năng 4500W - 2.7m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 58500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/DT1.jpg"
+    },
+    {
+      "id": "sp-146",
+      "code": "DT2",
+      "name": "Dây nguồn đa năng 4500W - 4.7m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 97500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/DT1.jpg"
+    },
+    {
+      "id": "sp-147",
+      "code": "DT3",
+      "name": "Dây nguồn đa năng 4500W - 9.5m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu cam | 20sp/thùng",
+      "price": 197500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/DT1.jpg"
+    },
+    {
+      "id": "sp-148",
+      "code": "DA3",
+      "name": "Dây phích âm - 2.5m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 34000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/DA3.jpg"
+    },
+    {
+      "id": "sp-149",
+      "code": "DA5",
+      "name": "Dây phích âm - 4.5m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 50000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/DA3.jpg"
+    },
+    {
+      "id": "sp-150",
+      "code": "DA1A",
+      "name": "Dây phích âm - 9.5m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu trắng | 20sp/thùng",
+      "price": 91000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/DA3.jpg"
+    },
+    {
+      "id": "sp-151",
+      "code": "DN1",
+      "name": "Dây nguồn đa năng 2200W - 1.8m",
+      "cat": "Dây nguồn & Công tắc đui",
+      "spec": "Màu đen | 40sp/thùng",
+      "price": 38500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/DN1.jpg"
+    },
+    {
+      "id": "sp-154",
+      "code": "ĐN1",
+      "name": "Bộ chia",
+      "cat": "Bổ trợ & Phụ kiện điện",
+      "spec": "Màu trắng | 40sp/thùng",
+      "price": 30500,
+      "discount": 10,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/ĐN1.jpg"
+    },
+    {
+      "id": "sp-155",
+      "code": "CB1",
+      "name": "Công tắc bảng điện",
+      "cat": "Bổ trợ & Phụ kiện điện",
+      "spec": "Màu trắng | 20sp/hộp, 10 hộp/thùng",
+      "price": 8200,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CB1.jpg"
+    },
+    {
+      "id": "sp-156",
+      "code": "CT1",
+      "name": "Công tắc quả nhót",
+      "cat": "Bổ trợ & Phụ kiện điện",
+      "spec": "Màu trắng ngà | 40sp/hộp, 10 hộp/thùng",
+      "price": 6300,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CT1.jpg"
+    },
+    {
+      "id": "sp-157",
+      "code": "CT2",
+      "name": "Công tắc quả nhót",
+      "cat": "Bổ trợ & Phụ kiện điện",
+      "spec": "Màu nâu | 40sp/hộp, 10 hộp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CT2.jpg"
+    },
+    {
+      "id": "sp-158",
+      "code": "CC1",
+      "name": "Cầu chì",
+      "cat": "Bổ trợ & Phụ kiện điện",
+      "spec": "Màu trắng | 40sp/hộp, 10 hộp/thùng",
+      "price": 7500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CC1.jpg"
+    },
+    {
+      "id": "sp-159",
+      "code": "CA1",
+      "name": "Bộ chụp áp",
+      "cat": "Bổ trợ & Phụ kiện điện",
+      "spec": "Màu trắng | 60sp/thùng",
+      "price": 6000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CA1.jpg"
+    },
+    {
+      "id": "sp-160",
+      "code": "BS1",
+      "name": "Bảng điện cầu dao sứ 30A + ổ cắm + 1 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BS1.jpg"
+    },
+    {
+      "id": "sp-161",
+      "code": "BĐ7",
+      "name": "Bảng điện cầu dao sứ 30A + ổ cắm + 2 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BĐ7.jpg"
+    },
+    {
+      "id": "sp-162",
+      "code": "BS3",
+      "name": "Bảng điện cầu dao sứ 30A + ổ cắm + 3 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BS3.jpg"
+    },
+    {
+      "id": "sp-163",
+      "code": "BC1",
+      "name": "Bảng điện cầu chì 30A + ổ cắm + 1 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 57500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BC1.jpg"
+    },
+    {
+      "id": "sp-164",
+      "code": "BC2",
+      "name": "Bảng điện cầu chì 30A + ổ cắm + 2 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 65500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BC2.jpg"
+    },
+    {
+      "id": "sp-165",
+      "code": "BC3",
+      "name": "Bảng điện cầu chì 30A + ổ cắm + 3 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 73500,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BC3.jpg"
+    },
+    {
+      "id": "sp-166",
+      "code": "BA1",
+      "name": "Bảng điện cầu dao an toàn 30A + ổ cắm + 1 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 79000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BA1.jpg"
+    },
+    {
+      "id": "sp-167",
+      "code": "BA2",
+      "name": "Bảng điện cầu dao an toàn 30A + ổ cắm + 2 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 88000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BA2.jpg"
+    },
+    {
+      "id": "sp-168",
+      "code": "BA3",
+      "name": "Bảng điện cầu dao an toàn 30A + ổ cắm + 3 công tắc",
+      "cat": "Bảng điện",
+      "spec": "Màu trắng | 10sp/thùng",
+      "price": 97000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/BA3.jpg"
+    },
+    {
+      "id": "sp-169",
+      "code": "CD20",
+      "name": "Cầu dao an toàn 20A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu đen | 20sp/hộp, 8 hộp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CD20.jpg"
+    },
+    {
+      "id": "sp-170",
+      "code": "CD30",
+      "name": "Cầu dao an toàn 30A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu đen | 20sp/hộp, 8 hộp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CD20.jpg"
+    },
+    {
+      "id": "sp-171",
+      "code": "CD40",
+      "name": "Cầu dao an toàn 40A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu đen | 20sp/hộp, 8 hộp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/CD20.jpg"
+    },
+    {
+      "id": "sp-172",
+      "code": "A20",
+      "name": "Aptomat 20A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu đen | 20sp/hộp, 8 hộp/thùng",
+      "price": 43000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/A20.jpg"
+    },
+    {
+      "id": "sp-173",
+      "code": "A30",
+      "name": "Aptomat 30A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu đen | 20sp/hộp, 8 hộp/thùng",
+      "price": 43000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/A20.jpg"
+    },
+    {
+      "id": "sp-174",
+      "code": "A40",
+      "name": "Aptomat 40A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu đen | 20sp/hộp, 8 hộp/thùng",
+      "price": 43000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/A20.jpg"
+    },
+    {
+      "id": "sp-176",
+      "code": "S30",
+      "name": "Cầu dao an toàn tay đế sứ 30A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu trắng đen | 20sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/S30.jpg"
+    },
+    {
+      "id": "sp-177",
+      "code": "S60",
+      "name": "Cầu dao an toàn tay đế sứ 60A",
+      "cat": "Aptomat & Cầu dao",
+      "spec": "Màu trắng đen | 15sp/thùng",
+      "price": 0,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/S60.jpg"
+    },
+    {
+      "id": "sp-178",
+      "code": "M1P-20A",
+      "name": "MCB 1P dòng định mức 20A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "12sp/hộp",
+      "price": 43000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M1P.jpg"
+    },
+    {
+      "id": "sp-179",
+      "code": "M1P-32A",
+      "name": "MCB 1P dòng định mức 32A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "12sp/hộp",
+      "price": 43000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M1P.jpg"
+    },
+    {
+      "id": "sp-180",
+      "code": "M1P-63A",
+      "name": "MCB 1P dòng định mức 63A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "12sp/hộp",
+      "price": 43000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M1P.jpg"
+    },
+    {
+      "id": "sp-181",
+      "code": "M2P-20A",
+      "name": "MCB 2P dòng định mức 20A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "6sp/hộp",
+      "price": 86000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M2P.jpg"
+    },
+    {
+      "id": "sp-182",
+      "code": "M2P-32A",
+      "name": "MCB 2P dòng định mức 32A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "6sp/hộp",
+      "price": 86000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M2P.jpg"
+    },
+    {
+      "id": "sp-183",
+      "code": "M2P-63A",
+      "name": "MCB 2P dòng định mức 63A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "6sp/hộp",
+      "price": 86000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M2P.jpg"
+    },
+    {
+      "id": "sp-184",
+      "code": "M3P-20A",
+      "name": "MCB 3P dòng định mức 20A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "4sp/hộp",
+      "price": 129000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M3P.jpg"
+    },
+    {
+      "id": "sp-185",
+      "code": "M3P-32A",
+      "name": "MCB 3P dòng định mức 32A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "4sp/hộp",
+      "price": 129000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M3P.jpg"
+    },
+    {
+      "id": "sp-186",
+      "code": "M3P-63A",
+      "name": "MCB 3P dòng định mức 63A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "6sp/hộp",
+      "price": 129000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/M3P.jpg"
+    },
+    {
+      "id": "sp-188",
+      "code": "RC2P-40A",
+      "name": "Cipi 2 tép chống giật 40A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "6sp/hộp ,120sp/thùng",
+      "price": 250000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/RC2P.jpg"
+    },
+    {
+      "id": "sp-189",
+      "code": "RC2P-63A",
+      "name": "Cipi 2 tép chống giật 63A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "6sp/hộp ,120sp/thùng",
+      "price": 250000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/RC2P.jpg"
+    },
+    {
+      "id": "sp-190",
+      "code": "MC3P-63A",
+      "name": "Cipi Khối 63A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "30sp/thùng",
+      "price": 417000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/MC3P.jpg"
+    },
+    {
+      "id": "sp-191",
+      "code": "MC3P-125A",
+      "name": "Cipi Khối 125A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "16sp/thùng",
+      "price": 485000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/MC3P.jpg"
+    },
+    {
+      "id": "sp-193",
+      "code": "AC3P-32A",
+      "name": "Khởi động từ AC Contactor 3P 32A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "50sp/thùng",
+      "price": 405000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AC3P.jpg"
+    },
+    {
+      "id": "sp-194",
+      "code": "AC3P-40A",
+      "name": "Khởi động từ AC Contactor 3P 40A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "50sp/thùng",
+      "price": 460000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AC3P.jpg"
+    },
+    {
+      "id": "sp-195",
+      "code": "AC3P-65A",
+      "name": "Khởi động từ AC Contactor 3P 65A",
+      "cat": "MCB - RCBO - MCCB",
+      "spec": "20sp/thùng",
+      "price": 720000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/AC3P.jpg"
+    },
+    {
+      "id": "sp-196",
+      "code": "TP-100W",
+      "name": "Bóng tích điện Tâm Phát 100W (2 pin)",
+      "cat": "Bóng tích điện & Đèn đội đầu",
+      "spec": "Pin 2x1200mAh | 6500K | Sáng ~4h",
+      "price": 0,
+      "discount": null,
+      "img": ""
+    },
+    {
+      "id": "sp-197",
+      "code": "TP-120W",
+      "name": "Bóng tích điện Tâm Phát 120W (2 pin)",
+      "cat": "Bóng tích điện & Đèn đội đầu",
+      "spec": "Pin 3x1800mAh | Ánh sáng trắng",
+      "price": 0,
+      "discount": null,
+      "img": ""
+    },
+    {
+      "code": "TP-3A",
+      "cat": "Bóng tích điện & Đèn đội đầu",
+      "name": "Đèn pin sạc đội đầu Tâm Phát TP-3A",
+      "spec": "2W | Pin Lithium 2x1800mAh | 2 chế độ",
+      "price": 0,
+      "id": "sp-198",
+      "img": ""
+    },
+    {
+      "code": "TP-6A",
+      "cat": "Bóng tích điện & Đèn đội đầu",
+      "name": "Đèn pin sạc đội đầu Tâm Phát TP-6A",
+      "spec": "3W | Pin Lithium 2x1800mAh | 2 chế độ",
+      "price": 0,
+      "id": "sp-199",
+      "img": ""
+    },
+    {
+      "code": "TP-2L",
+      "cat": "Gia dụng & Ấm siêu tốc",
+      "name": "Ấm siêu tốc Inox 201 Tâm Phát TP 2L",
+      "spec": "1500W | 2 lít | Đế xoay 360°",
+      "price": 195000,
+      "id": "sp-200",
+      "img": ""
+    },
+    {
+      "code": "TP-2688",
+      "cat": "Gia dụng & Ấm siêu tốc",
+      "name": "Ấm siêu tốc Inox Tâm Phát TP 2688",
+      "spec": "1500W | 2.6 lít | Tự ngắt khi sôi",
+      "price": 0,
+      "id": "sp-201",
+      "img": ""
+    },
+    {
+      "id": "sp-202",
+      "code": "TP-2626",
+      "name": "Ấm siêu tốc Inox Tâm Phát TP 2626",
+      "cat": "Gia dụng & Ấm siêu tốc",
+      "spec": "1500W | 2.5 lít | Tự ngắt khi sôi",
+      "price": 175000,
+      "discount": null,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/TP-2626.jpg"
+    },
+    {
+      "code": "HH-2477",
+      "cat": "Gia dụng & Ấm siêu tốc",
+      "name": "Nồi cơm điện HandyHouse HH-2477",
+      "spec": "900W | 1.8 lít | 1200g",
+      "price": 780000,
+      "id": "sp-203",
+      "img": ""
+    },
+    {
+      "code": "HH-2599",
+      "cat": "Gia dụng & Ấm siêu tốc",
+      "name": "Ấm siêu tốc HandyHouse HH-2599",
+      "spec": "1500W | 2.5 lít",
+      "price": 175000,
+      "id": "sp-204",
+      "img": ""
+    },
+    {
+      "code": "PT-2688",
+      "cat": "Máy rửa xe & Máy ép chậm",
+      "name": "Máy xịt rửa xe 2800W 150bar PT-2688",
+      "spec": "Dây 10m | 12L/phút | BH 1 năm",
+      "price": 1750000,
+      "id": "sp-205",
+      "img": ""
+    },
+    {
+      "code": "PT-2699",
+      "cat": "Máy rửa xe & Máy ép chậm",
+      "name": "Máy xịt rửa xe 2800W 150bar PT-2699",
+      "spec": "Dây 10m | 12L/phút | BH 1 năm",
+      "price": 0,
+      "id": "sp-206",
+      "img": ""
+    },
+    {
+      "code": "TP-2566",
+      "cat": "Máy rửa xe & Máy ép chậm",
+      "name": "Máy ép chậm Tâm Phát TP 2566",
+      "spec": "Trục xoắn ốc | Động cơ DC êm",
+      "price": 829000,
+      "id": "sp-207",
+      "img": ""
+    },
+    {
+      "code": "TP-2568",
+      "cat": "Máy rửa xe & Máy ép chậm",
+      "name": "Máy ép chậm Tâm Phát TP 2568",
+      "spec": "250W | 35-45 vòng/phút | Khóa an toàn",
+      "price": 1250000,
+      "id": "sp-208",
+      "img": ""
+    },
+    {
+      "code": "RO-LOI123",
+      "cat": "Phụ kiện lọc nước",
+      "name": "Bộ 3 lõi lọc thô AQUA 10 inch",
+      "spec": "PP 5µm + Than hoạt tính + PP 1µm",
+      "price": 65000,
+      "id": "sp-209",
+      "img": ""
+    },
+    {
+      "code": "RO-PP10",
+      "cat": "Phụ kiện lọc nước",
+      "name": "Lõi lọc PP 10 inch",
+      "spec": "Thay định kỳ máy lọc nước RO",
+      "price": 27000,
+      "id": "sp-210",
+      "img": ""
+    },
+    {
+      "code": "RO-CTO10",
+      "cat": "Phụ kiện lọc nước",
+      "name": "Lõi lọc CTO 10 inch",
+      "spec": "Than hoạt tính ép khối",
+      "price": 45000,
+      "id": "sp-211",
+      "img": ""
+    },
+    {
+      "code": "RO-3.2G",
+      "cat": "Phụ kiện lọc nước",
+      "name": "Bình áp nhựa RO 3.2G TECOMEN",
+      "spec": "Bình áp chứa nước tinh khiết",
+      "price": 325000,
+      "id": "sp-212",
+      "img": ""
+    },
+    {
+      "code": "RO-MEM",
+      "cat": "Phụ kiện lọc nước",
+      "name": "Màng lọc RO Aquagold",
+      "spec": "Màng thẩm thấu ngược",
+      "price": 280000,
+      "id": "sp-213",
+      "img": ""
+    },
+    {
+      "code": "RO-VBA",
+      "cat": "Phụ kiện lọc nước",
+      "name": "Van bình áp máy lọc nước",
+      "spec": "Phụ kiện thay thế tiêu chuẩn",
+      "price": 20000,
+      "id": "sp-214",
+      "img": ""
+    },
+    {
+      "id": "sp-215",
+      "code": "GAS-PQ68",
+      "name": "Van gas an toàn PQ-68",
+      "cat": "Dây & Van Gas",
+      "spec": "Van gas dân dụng",
+      "price": 89000,
+      "discount": 0,
+      "img": "https://raw.githubusercontent.com/thienanpham47s1-oss/cataloghoangkhang.github.io/main/images/GAS-PQ68.jpg"
+    },
+    {
+      "code": "GAS-PQ79",
+      "cat": "Dây & Van Gas",
+      "name": "Van cao áp PQ-79",
+      "spec": "Van cao áp chất lượng cao",
+      "price": 120000,
+      "id": "sp-216",
+      "img": ""
+    },
+    {
+      "code": "GAS-30M",
+      "cat": "Dây & Van Gas",
+      "name": "Dây dẫn gas cuộn 30m",
+      "spec": "Fine Wave / Redhome",
+      "price": 380000,
+      "id": "sp-217",
+      "img": ""
+    },
+    {
+      "code": "GAS-45M",
+      "cat": "Dây & Van Gas",
+      "name": "Dây dẫn gas cuộn 45m",
+      "spec": "Fine Wave / Redhome",
+      "price": 650000,
+      "id": "sp-218",
+      "img": ""
+    },
+    {
+      "code": "PK-DEMO",
+      "cat": "Kệ & Phụ kiện",
+      "name": "Kệ trưng bày thiết bị điện Sunny XT",
+      "spec": "Thêm / chỉnh sửa trong mục Quản trị",
+      "price": 0,
+      "id": "sp-219",
+      "img": ""
+    }
+  ],
+  "settings": {
+    "discount": 10,
+    "showPrice": true
+  },
+  "salesList": [
+    {
+      "name": "Mai Hữu Phước",
+      "phone": "0792132776",
+      "display": "Mai Hữu Phước (0792 132 776)"
+    }
+  ]
+}
